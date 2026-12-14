@@ -1,0 +1,6785 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>United Community Support Initiative (UCSI) — Building Stronger Communities Together</title>
+    <meta
+      name="description"
+      content="United Community Support Initiative (UCSI) advances community development in Nigeria through skill acquisition, health and environmental initiatives, humanitarian support, and social justice."
+    />
+    <meta property="og:title" content="United Community Support Initiative (UCSI)" />
+    <meta
+      property="og:description"
+      content="Building stronger communities together across Nigeria through practical empowerment, sustainable initiatives, and humanitarian action."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3.3 & Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      :root {
+        --ucsi-navy: #1E293B;
+        --ucsi-navy-dark: #0F172A;
+        --ucsi-blue: #1D4ED8;
+        --ucsi-forest: #166534;
+        --ucsi-green: #15803D;
+        --ucsi-ivory: #F8FAFC;
+        --ucsi-beige: #F1F5F9;
+        --ucsi-charcoal: #1E293B;
+        --ucsi-muted: #64748B;
+        --ucsi-white: #FFFFFF;
+        --ucsi-hairline: #E2E8F0;
+        --ucsi-shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.05);
+        --ucsi-shadow-md: 0 12px 32px rgba(0, 0, 0, 0.08);
+        --ucsi-radius: 8px;
+        --ucsi-font-sans: "Plus Jakarta Sans", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        --ucsi-ease: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 88px;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--ucsi-font-sans);
+        font-size: 1rem;
+        line-height: 1.7;
+        color: var(--ucsi-charcoal);
+        background-color: var(--ucsi-white);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body.preloader-active {
+        overflow: hidden;
+      }
+
+      h1, h2, h3, h4, .font-heading {
+        font-family: var(--ucsi-font-sans);
+        color: var(--ucsi-charcoal);
+        letter-spacing: -0.02em;
+        font-weight: 700;
+      }
+
+/* ===========================================================
+   GIRLS UNIT — editorial section
+=========================================================== */
+.girls-unit-section {
+  position: relative;
+  overflow: hidden;
+  padding: 108px 0 112px;
+  background: #f2f4ee;
+  color: #203a2c;
+}
+.girls-unit-section::before {
+  content: "";
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  right: -210px;
+  top: -190px;
+  border: 1px solid rgba(45, 83, 59, .10);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.girls-unit-layout {
+  display: grid;
+  grid-template-columns: 1.02fr .98fr;
+  gap: clamp(38px, 7vw, 100px);
+  align-items: center;
+}
+.girls-unit-eyebrow, .girls-unit-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #6c806e;
+  font-size: .69rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.girls-unit-eyebrow-line {
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: #789477;
+}
+.girls-unit-title {
+  max-width: 650px;
+  margin: 22px 0 24px;
+  color: #1d382a;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2.8rem, 5.2vw, 4.6rem);
+  font-weight: 500;
+  line-height: .99;
+  letter-spacing: -.045em;
+}
+.girls-unit-title span {
+  display: block;
+  color: #789477;
+  font-style: italic;
+}
+.girls-unit-lead {
+  max-width: 610px;
+  margin-bottom: 16px;
+  color: #354b3d;
+  font-size: 1.04rem;
+  line-height: 1.85;
+}
+.girls-unit-description {
+  max-width: 610px;
+  color: #748076;
+  font-size: .92rem;
+  line-height: 1.9;
+}
+.girls-unit-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 17px;
+  padding: 14px 0;
+  border-bottom: 1px solid #789477;
+  color: #284b36;
+  font-size: .87rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap .25s ease, color .25s ease;
+}
+.girls-unit-cta:hover { gap: 31px; color: #789477; }
+.girls-unit-visual {
+  position: relative;
+  display: flex;
+  min-height: 390px;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(27px, 4vw, 48px);
+  background: #1d3c2d;
+  color: #fff;
+  isolation: isolate;
+}
+.girls-unit-visual::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(45deg, transparent 49.8%, rgba(255,255,255,.045) 50%, transparent 50.2%);
+  background-size: 34px 34px, 100% 100%;
+}
+.girls-unit-visual-top, .girls-unit-visual-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.girls-unit-kicker { color: #c4d1c1; }
+.girls-unit-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 50%;
+  color: #d5dfc9;
+  font-size: 1.1rem;
+}
+.girls-unit-statement {
+  position: relative;
+  z-index: 1;
+  max-width: 470px;
+  margin: 42px 0;
+  color: #f4f3e9;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.025em;
+}
+.girls-unit-bottom-rule {
+  width: 36px;
+  height: 1px;
+  background: #b8c9b1;
+}
+.girls-unit-visual-bottom span:last-child {
+  color: #c5d1c2;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+.girls-unit-orbit {
+  position: absolute;
+  z-index: -1;
+  width: 280px;
+  height: 280px;
+  right: -115px;
+  bottom: -140px;
+  border: 1px solid rgba(216, 229, 207, .18);
+  border-radius: 50%;
+}
+.girls-unit-orbit-two {
+  width: 390px;
+  height: 390px;
+  right: -170px;
+  bottom: -195px;
+}
+.girls-unit-focus { margin-top: 92px; }
+.girls-unit-focus-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 25px;
+}
+.girls-unit-focus-heading p {
+  max-width: 440px;
+  margin: 0;
+  color: #778278;
+  font-size: .88rem;
+  line-height: 1.7;
+}
+.girls-unit-focus-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #d7ded4;
+  border-bottom: 1px solid #d7ded4;
+}
+.girls-focus-card {
+  position: relative;
+  min-height: 240px;
+  padding: 27px 23px 25px;
+  border-right: 1px solid #d7ded4;
+  transition: background .25s ease, transform .25s ease;
+}
+.girls-focus-card:first-child { border-left: 1px solid #d7ded4; }
+.girls-focus-card:hover { background: rgba(255,255,255,.62); transform: translateY(-4px); }
+.girls-focus-number {
+  color: #91a18f;
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.girls-focus-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  margin: 23px 0 18px;
+  place-items: center;
+  border: 1px solid #cbd6c8;
+  border-radius: 50%;
+  color: #54765b;
+  font-size: 1.05rem;
+}
+.girls-focus-card h3 {
+  margin: 0 0 10px;
+  color: #294333;
+  font-size: .98rem;
+  font-weight: 700;
+}
+.girls-focus-card p {
+  margin: 0;
+  color: #788279;
+  font-size: .82rem;
+  line-height: 1.75;
+}
+@media (max-width: 991.98px) {
+  .girls-unit-section { padding: 82px 0; }
+  .girls-unit-layout { grid-template-columns: 1fr; gap: 38px; }
+  .girls-unit-visual { min-height: 330px; }
+  .girls-unit-focus-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .girls-focus-card:nth-child(3) { border-left: 1px solid #d7ded4; }
+  .girls-focus-card:nth-child(-n+2) { border-bottom: 1px solid #d7ded4; }
+}
+@media (max-width: 575.98px) {
+  .girls-unit-section { padding: 70px 0; }
+  .girls-unit-title { font-size: clamp(2.55rem, 12vw, 3.4rem); }
+  .girls-unit-visual { min-height: 300px; padding: 25px; }
+  .girls-unit-statement { font-size: 2.15rem; }
+  .girls-unit-focus { margin-top: 66px; }
+  .girls-unit-focus-heading { align-items: start; flex-direction: column; gap: 12px; }
+  .girls-unit-focus-grid { grid-template-columns: 1fr; }
+  .girls-focus-card, .girls-focus-card:first-child,
+  .girls-focus-card:nth-child(3) {
+    min-height: auto;
+    padding: 24px 20px;
+    border-left: 1px solid #d7ded4;
+    border-bottom: 1px solid #d7ded4;
+  }
+  .girls-focus-icon { margin: 16px 0 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .girls-focus-card, .girls-unit-cta { transition: none; }
+}
+      a {
+        color: var(--ucsi-blue);
+        transition: color 0.18s var(--ucsi-ease);
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: var(--ucsi-navy);
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--ucsi-blue);
+        outline-offset: 2px;
+      }
+
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        z-index: 9999;
+        padding: 0.75rem 1.25rem;
+        background: var(--ucsi-navy);
+        color: var(--ucsi-white);
+        font-weight: 600;
+      }
+
+      .skip-link:focus {
+        left: 1rem;
+        top: 1rem;
+      }
+
+      /* -----------------------------------------------------------
+         1. PRELOADER
+      ----------------------------------------------------------- */
+      #ucsi-preloader {
+        position: fixed;
+        inset: 0;
+        z-index: 9990;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--ucsi-white);
+        padding: 1.5rem;
+        transition: opacity 0.45s var(--ucsi-ease), visibility 0.45s var(--ucsi-ease);
+      }
+
+      #ucsi-preloader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .preloader-inner {
+        max-width: 360px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .preloader-logo-img {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+        margin: 0 auto 1.25rem;
+        display: block;
+      }
+
+      .preloader-title {
+        font-weight: 800;
+        font-size: 1.1rem;
+        color: var(--ucsi-navy);
+        letter-spacing: 0.02em;
+        margin-bottom: 0.2rem;
+      }
+
+      .preloader-subtitle {
+        font-size: 0.75rem;
+        color: var(--ucsi-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 1.25rem;
+      }
+
+      .preloader-progress-track {
+        width: 100%;
+        max-width: 220px;
+        height: 3px;
+        margin: 0 auto;
+        background-color: #E2E8F0;
+        border-radius: 2px;
+        overflow: hidden;
+      }
+
+      .preloader-progress-bar {
+        height: 100%;
+        width: 25%;
+        background-color: var(--ucsi-blue);
+        border-radius: 2px;
+        transition: width 0.25s var(--ucsi-ease);
+      }
+
+      /* -----------------------------------------------------------
+         2. STICKY TOP NAVIGATION BAR
+      ----------------------------------------------------------- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 1030;
+        background-color: var(--ucsi-navy-dark);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .navbar-ucsi {
+        min-height: 84px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      .brand-lockup {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.85rem;
+        text-decoration: none;
+        flex-shrink: 0;
+      }
+
+      .brand-logo-img {
+        width: 48px;
+        height: 48px;
+        object-fit: contain;
+        background: white;
+        border-radius: 50%;
+        padding: 3px;
+      }
+
+      .brand-text-col {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.15;
+      }
+
+      .brand-title-text {
+        font-size: 1.2rem;
+        font-weight: 800;
+        color: #FFFFFF;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+
+      .brand-sub-text {
+        font-size: 0.625rem;
+        font-weight: 600;
+        color: #94A3B8;
+        letter-spacing: 0.05em;
+        white-space: nowrap;
+        text-transform: uppercase;
+      }
+
+      .desktop-nav {
+        display: none;
+        align-items: center;
+        gap: 1.5rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      @media (min-width: 992px) {
+        .desktop-nav {
+          display: flex;
+        }
+      }
+
+      .nav-item-ucsi {
+        position: relative;
+      }
+
+      .nav-link-ucsi {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.5rem 0;
+        font-size: 0.925rem;
+        font-weight: 600;
+        color: #E2E8F0;
+        text-decoration: none;
+        white-space: nowrap;
+        background: transparent;
+        border: 0;
+      }
+
+      .nav-link-ucsi:hover,
+      .nav-link-ucsi:focus-visible,
+      .nav-link-ucsi.is-active {
+        color: #FFFFFF;
+      }
+
+      .nav-dropdown-panel {
+        position: absolute;
+        top: calc(100% + 0.4rem);
+        left: 0;
+        min-width: 220px;
+        background-color: var(--ucsi-white);
+        border: 1px solid var(--ucsi-hairline);
+        border-radius: var(--ucsi-radius);
+        box-shadow: var(--ucsi-shadow-md);
+        padding: 0.4rem 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(6px);
+        transition: opacity 0.18s var(--ucsi-ease), transform 0.18s var(--ucsi-ease), visibility 0.18s;
+        z-index: 1050;
+      }
+
+      .nav-item-ucsi.has-dropdown::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        height: 12px;
+      }
+
+      @media (min-width: 992px) {
+        .nav-item-ucsi.has-dropdown:hover .nav-dropdown-panel,
+        .nav-item-ucsi.has-dropdown:focus-within .nav-dropdown-panel,
+        .nav-item-ucsi.has-dropdown.is-open .nav-dropdown-panel {
+          opacity: 1;
+          visibility: visible;
+          transform: translateY(0);
+        }
+      }
+
+      .nav-dropdown-item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding: 0.55rem 1.15rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--ucsi-charcoal);
+        text-decoration: none;
+        background: transparent;
+        border: 0;
+        text-align: left;
+      }
+
+      .nav-dropdown-item:hover,
+      .nav-dropdown-item:focus-visible {
+        background-color: #F8FAFC;
+        color: var(--ucsi-blue);
+      }
+
+      .nav-cta-group {
+        display: none;
+        align-items: center;
+        gap: 0.75rem;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 992px) {
+        .nav-cta-group {
+          display: flex;
+        }
+      }
+
+      .btn-nav-member {
+        background-color: transparent;
+        color: #FFFFFF;
+        border: 1.5px solid rgba(255, 255, 255, 0.4);
+        border-radius: var(--ucsi-radius);
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: background-color 0.18s, border-color 0.18s;
+      }
+
+      .btn-nav-member:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+        border-color: #FFFFFF;
+        color: #FFFFFF;
+      }
+
+      .btn-nav-donate {
+        background-color: var(--ucsi-blue);
+        color: #FFFFFF;
+        border: 1.5px solid var(--ucsi-blue);
+        border-radius: var(--ucsi-radius);
+        padding: 0.5rem 1.15rem;
+        font-size: 0.875rem;
+        font-weight: 700;
+        white-space: nowrap;
+        transition: background-color 0.18s;
+      }
+
+      .btn-nav-donate:hover {
+        background-color: #1E40AF;
+        color: #FFFFFF;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: var(--ucsi-radius);
+        background-color: transparent;
+        color: #FFFFFF;
+      }
+
+      @media (min-width: 992px) {
+        .mobile-menu-btn {
+          display: none;
+        }
+      }
+
+      /* Mobile Offcanvas */
+      .offcanvas-ucsi {
+        background-color: var(--ucsi-white);
+        max-width: 340px;
+      }
+
+      .mobile-nav-list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .mobile-nav-item {
+        border-bottom: 1px solid var(--ucsi-hairline);
+      }
+
+      .mobile-nav-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        min-height: 50px;
+        padding: 0.75rem 0.25rem;
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--ucsi-charcoal);
+        text-decoration: none;
+        background: transparent;
+        border: 0;
+        text-align: left;
+      }
+
+      .mobile-submenu {
+        display: none;
+        padding: 0 0 0.75rem 1rem;
+      }
+
+      .mobile-submenu.is-open {
+        display: block;
+      }
+
+      .mobile-submenu a,
+      .mobile-submenu button {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 0.45rem 0;
+        font-size: 0.9375rem;
+        color: var(--ucsi-muted);
+        text-decoration: none;
+        background: transparent;
+        border: 0;
+      }
+
+      /* -----------------------------------------------------------
+         3. HERO SECTION (Advanced 3D Cinematic Slider)
+      ----------------------------------------------------------- */
+      .hero-section {
+        position: relative;
+        background-color: #0F172A;
+        color: var(--ucsi-white);
+        padding-top: 5.5rem;
+        padding-bottom: 6.5rem;
+        overflow: hidden;
+        perspective: 1500px;
+        transform-style: preserve-3d;
+      }
+
+      .hero-bg-media {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        transform-style: preserve-3d;
+      }
+
+      .hero-bg-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        opacity: 0.35;
+        transition: transform 1.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.8s ease;
+        will-change: transform, opacity;
+      }
+
+      .hero-scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(15, 23, 42, 0.88) 0%, rgba(15, 23, 42, 0.8) 100%);
+        z-index: 1;
+      }
+
+      .hero-content-wrap {
+        position: relative;
+        z-index: 2;
+        max-width: 820px;
+        margin: 0 auto;
+        text-align: center;
+        transform-style: preserve-3d;
+        transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 1s cubic-bezier(0.16, 1, 0.3, 1);
+        will-change: transform, opacity;
+      }
+
+      /* 3D Slide Transition States */
+      .hero-content-wrap.is-exiting {
+        transform: scale(0.92) translateZ(-80px) translateX(-40px) rotateY(-4deg);
+        opacity: 0;
+      }
+
+      .hero-content-wrap.is-entering {
+        animation: hero3DEnter 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      @keyframes hero3DEnter {
+        0% {
+          transform: scale(1.08) translateZ(80px) translateX(40px) rotateY(4deg);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(1) translateZ(0) translateX(0) rotateY(0);
+          opacity: 1;
+        }
+      }
+
+      .hero-bg-media.is-3d-animating img {
+        transform: scale(1.1) translateZ(50px) rotateY(2deg);
+        opacity: 0.2;
+      }
+
+      .hero-eyebrow {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #93C5FD;
+        margin-bottom: 1.25rem;
+        background: rgba(37, 99, 235, 0.18);
+        padding: 0.4rem 1rem;
+        border-radius: 50px;
+        border: 1px solid rgba(147, 197, 253, 0.3);
+      }
+
+      .hero-headline {
+        font-size: clamp(2.25rem, 4.2vw, 3.6rem);
+        font-weight: 800;
+        line-height: 1.18;
+        color: #FFFFFF;
+        text-wrap: balance;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-description {
+        font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+        line-height: 1.75;
+        color: #CBD5E1;
+        max-width: 66ch;
+        margin: 0 auto 2.5rem;
+      }
+
+      .hero-cta-group {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .btn-hero-primary {
+        background-color: var(--ucsi-blue);
+        color: #FFFFFF;
+        border: 1.5px solid var(--ucsi-blue);
+        border-radius: var(--ucsi-radius);
+        padding: 0.75rem 1.75rem;
+        font-size: 1rem;
+        font-weight: 700;
+        transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s, box-shadow 0.2s;
+      }
+
+      .btn-hero-primary:hover {
+        background-color: #1E40AF;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+      }
+
+      .btn-hero-outline {
+        background-color: transparent;
+        color: #FFFFFF;
+        border: 1.5px solid rgba(255, 255, 255, 0.65);
+        border-radius: var(--ucsi-radius);
+        padding: 0.75rem 1.75rem;
+        font-size: 1rem;
+        font-weight: 600;
+        transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+      }
+
+      .btn-hero-outline:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+        border-color: #FFFFFF;
+        color: #FFFFFF;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+      }
+
+      .hero-nav-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 10;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: rgba(15, 23, 42, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        color: #FFFFFF;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        transition: background-color 0.2s, transform 0.2s, border-color 0.2s;
+        cursor: pointer;
+      }
+
+      .hero-nav-arrow:hover {
+        background: var(--ucsi-blue);
+        border-color: var(--ucsi-blue);
+        transform: translateY(-50%) scale(1.05);
+      }
+
+      .hero-prev-btn { left: 1.5rem; }
+      .hero-next-btn { right: 1.5rem; }
+
+      .hero-slider-indicators {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 3rem;
+      }
+
+      .hero-dot-btn {
+        width: 28px;
+        height: 4px;
+        border-radius: 2px;
+        background-color: rgba(255, 255, 255, 0.3);
+        border: 0;
+        padding: 0;
+        transition: background-color 0.2s, width 0.2s;
+      }
+
+      .hero-dot-btn.is-active {
+        width: 44px;
+        background-color: #60A5FA;
+      }
+
+      /* Modern Framer Motion-like Tactile Cards and Buttons */
+      .impact-card, .project-card, .publication-card, .news-secondary-card, .governance-item, .partner-logo-card {
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s;
+      }
+
+      .impact-card:hover, .project-card:hover, .publication-card:hover, .news-secondary-card:hover, .governance-item:hover, .partner-logo-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.08);
+      }
+
+      .btn-primary, .btn-outline-primary, .btn-nav-donate, .btn-nav-member {
+        transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s, color 0.2s;
+      }
+
+      .btn-primary:hover, .btn-outline-primary:hover, .btn-nav-donate:hover, .btn-nav-member:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+      }
+
+      .btn-primary:active, .btn-outline-primary:active {
+        transform: translateY(0);
+      }
+
+      /* -----------------------------------------------------------
+         4. IMPACT STATISTICS SECTION
+      ----------------------------------------------------------- */
+      .impact-section {
+        background-color: var(--ucsi-white);
+        border-bottom: 1px solid var(--ucsi-hairline);
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+
+      .impact-card {
+        height: 100%;
+        padding: 2rem;
+        background-color: var(--ucsi-ivory);
+        border: 1px solid var(--ucsi-hairline);
+        border-radius: var(--ucsi-radius);
+        transition: transform 0.2s var(--ucsi-ease), box-shadow 0.2s var(--ucsi-ease);
+      }
+
+      .impact-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--ucsi-shadow-sm);
+      }
+
+      .impact-icon-box {
+        width: 48px;
+        height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: var(--ucsi-radius);
+        background-color: rgba(37, 99, 235, 0.1);
+        color: var(--ucsi-blue);
+        font-size: 1.35rem;
+        margin-bottom: 1.25rem;
+      }
+
+/* ==========================================
+   PREMIUM PARTNERS MARQUEE
+========================================== */
+
+.partners-section {
+    position: relative;
+    padding: 65px 0 75px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 15% 50%,
+            rgba(147, 197, 253, 0.10),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 50%,
+            rgba(196, 181, 253, 0.10),
+            transparent 45%
+        ),
+        #ffffff;
+}
+
+.partners-section .section-heading {
+    color: #172b4d;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin: 8px 0;
+}
+
+.partners-section .container > p {
+    font-size: 14px;
+}
+
+/* Marquee viewport */
+
+.partners-marquee-viewport {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 7%,
+        #000 93%,
+        transparent
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        #000 7%,
+        #000 93%,
+        transparent
+    );
+}
+
+/* Moving track */
+
+.partners-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: partnersScroll 38s linear infinite;
+    will-change: transform;
+}
+
+.partners-group {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-right: 18px;
+}
+
+/* Individual partner card */
+
+.partner-logo-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 265px;
+    min-height: 82px;
+    padding: 15px 18px;
+
+    flex-shrink: 0;
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: linear-gradient(
+        130deg,
+        rgba(255,255,255,0.98),
+        rgba(241,246,255,0.92) 55%,
+        rgba(248,245,255,0.96)
+    );
+
+    border: 1px solid rgba(148, 163, 184, 0.23);
+
+    box-shadow:
+        0 4px 18px rgba(15, 23, 42, 0.035),
+        inset 0 1px 0 rgba(255,255,255,0.95);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+/* Subtle gradient reflection */
+
+.partner-logo-card::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    right: -65px;
+    top: -70px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(147,197,253,0.22),
+        rgba(196,181,253,0.08) 50%,
+        transparent 72%
+    );
+    pointer-events: none;
+}
+
+.partner-logo-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(96, 165, 250, 0.4);
+
+    box-shadow:
+        0 12px 28px rgba(30, 64, 175, 0.08),
+        0 0 15px rgba(167, 139, 250, 0.08);
+}
+
+/* Icon styling */
+
+.partner-logo-card > i {
+    position: relative;
+    z-index: 1;
+
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #e5efff,
+        #eeeaff
+    );
+
+    color: #4669a5 !important;
+    font-size: 20px !important;
+    flex-shrink: 0;
+}
+
+/* Partner text */
+
+.partner-logo-card > div {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.partner-logo-card .fw-bold {
+    font-size: 13px;
+    font-weight: 700 !important;
+    line-height: 1.4;
+    color: #263750;
+}
+
+.partner-logo-card .small {
+    font-size: 10px;
+    color: #8491a5 !important;
+    margin-top: 3px;
+    letter-spacing: 0.3px;
+}
+
+/* Continuous scrolling */
+
+@keyframes partnersScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause on hover */
+
+.partners-marquee-viewport:hover .partners-marquee-track {
+    animation-play-state: paused;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 767px) {
+    .partners-section {
+        padding: 45px 0 55px;
+    }
+
+    .partner-logo-card {
+        width: 235px;
+        min-height: 75px;
+        padding: 12px 15px;
+    }
+
+    .partners-group {
+        gap: 12px;
+        padding-right: 12px;
+    }
+
+    .partners-marquee-track {
+        animation-duration: 30s;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .partners-marquee-track {
+        animation: none;
+        transform: none;
+    }
+
+    .partner-logo-card {
+        transition: none;
+    }
+}
+
+      .impact-number {
+        font-size: clamp(2.25rem, 3.2vw, 3rem);
+        font-weight: 800;
+        color: var(--ucsi-navy);
+        line-height: 1.1;
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 0.5rem;
+      }
+
+      .impact-title {
+        font-size: 1.125rem;
+        font-weight: 700;
+        color: var(--ucsi-charcoal);
+        margin-bottom: 0.4rem;
+      }
+
+      .impact-desc {
+        font-size: 0.95rem;
+        color: var(--ucsi-muted);
+        margin: 0;
+      }
+
+/* ===========================================================
+   ABOUT UCSI
+=========================================================== */
+
+.about-section {
+  position: relative;
+  padding: 110px 0 100px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -180px;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: rgba(27, 115, 74, 0.035);
+  pointer-events: none;
+}
+
+.about-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+.about-intro {
+  padding-bottom: 75px;
+}
+
+.about-content {
+  max-width: 620px;
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #258052;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow-line {
+  width: 27px;
+  height: 2px;
+  background: #258052;
+  display: inline-block;
+}
+
+.about-title {
+  max-width: 600px;
+  margin: 0 0 25px;
+  color: #142c21;
+  font-family: inherit;
+  font-size: clamp(38px, 4.3vw, 58px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -2px;
+}
+
+.about-title span {
+  display: block;
+  color: #278052;
+}
+
+.about-lead {
+  max-width: 560px;
+  margin-bottom: 15px;
+  color: #3f5047;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.8;
+}
+
+.about-description {
+  max-width: 560px;
+  margin-bottom: 30px;
+  color: #77837c;
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+}
+
+.btn-about-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 14px 21px;
+  border: 1px solid #20754b;
+  border-radius: 5px;
+  background: #20754b;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  transition: background .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+
+.btn-about-primary:hover {
+  background: #165b39;
+  border-color: #165b39;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(32, 117, 75, .18);
+}
+
+.btn-about-primary i {
+  font-size: 16px;
+}
+
+.about-action-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #718077;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.about-action-note i {
+  color: #278052;
+  font-size: 17px;
+}
+
+/* IMAGE */
+
+.about-visual {
+  position: relative;
+  max-width: 570px;
+  margin-left: auto;
+  padding: 0 17px 17px 0;
+}
+
+.about-image-main {
+  position: relative;
+  height: 465px;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #e9f0eb;
+  z-index: 2;
+}
+
+.about-image-main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 55%,
+    rgba(9, 35, 23, .22) 100%
+  );
+  pointer-events: none;
+}
+
+.about-image-main img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .8s ease;
+}
+
+.about-visual:hover .about-image-main img {
+  transform: scale(1.045);
+}
+
+.about-image-overlay {
+  position: absolute;
+  z-index: 3;
+  left: -32px;
+  bottom: 45px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 290px;
+  padding: 18px 21px;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(19, 48, 32, .13);
+}
+
+.overlay-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #eaf4ee;
+  color: #20754b;
+  font-size: 21px;
+}
+
+.about-image-overlay strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #193a29;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.about-image-overlay span {
+  display: block;
+  color: #7a877e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.about-visual-accent {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 65%;
+  height: 75%;
+  border: 2px solid #258052;
+  border-radius: 7px;
+  z-index: 1;
+}
+
+/* PILLARS */
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 100px;
+  border-top: 1px solid #e9eee9;
+  border-bottom: 1px solid #e9eee9;
+}
+
+.pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 26px 19px;
+  border-right: 1px solid #e9eee9;
+  transition: background .3s ease;
+}
+
+.pillar-item:first-child {
+  padding-left: 0;
+}
+
+.pillar-item:last-child {
+  border-right: 0;
+}
+
+.pillar-item:hover {
+  background: #f7faf8;
+}
+
+.pillar-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 5px;
+  background: #eaf4ee;
+  color: #258052;
+  font-size: 20px;
+}
+
+.pillar-item h4 {
+  margin: 2px 0 7px;
+  color: #193a29;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.pillar-item p {
+  margin: 0;
+  color: #849087;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* GOVERNANCE */
+
+.governance-section {
+  scroll-margin-top: 100px;
+}
+
+.governance-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.governance-heading .section-eyebrow {
+  margin-bottom: 13px;
+}
+
+.governance-heading h3 {
+  margin: 0 0 10px;
+  color: #193a29;
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.governance-heading p {
+  max-width: 600px;
+  margin: 0;
+  color: #7d8981;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.governance-heading-icon {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e3ece5;
+  border-radius: 50%;
+  background: #f6faf7;
+  color: #258052;
+  font-size: 30px;
+}
+
+/* TABS */
+
+.governance-tabs {
+  display: flex;
+  align-items: stretch;
+  gap: 7px;
+  padding: 7px;
+  border: 1px solid #e7eee8;
+  border-radius: 7px;
+  background: #f8faf8;
+}
+
+.governance-tab {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 12px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #758279;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all .25s ease;
+}
+
+.governance-tab i {
+  font-size: 17px;
+}
+
+.governance-tab:hover {
+  background: #edf5ef;
+  color: #20754b;
+}
+
+.governance-tab.is-active {
+  background: #20754b;
+  color: #fff;
+  box-shadow: 0 5px 14px rgba(32, 117, 75, .15);
+}
+
+/* PANEL */
+
+.governance-content {
+  min-height: 300px;
+  margin-top: 20px;
+  padding: 35px;
+  border: 1px solid #e8eee9;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 10px 35px rgba(20, 55, 35, .035);
+}
+
+.governance-panel {
+  display: none;
+  animation: governanceFade .4s ease both;
+}
+
+.governance-panel.is-active {
+  display: block;
+}
+
+.governance-panel[hidden] {
+  display: none !important;
+}
+
+@keyframes governanceFade {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.governance-panel-intro {
+  max-width: 690px;
+  margin-bottom: 27px;
+}
+
+.panel-kicker,
+.team-role {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #278052;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.governance-panel-intro h4,
+.membership-copy h4 {
+  margin: 0 0 9px;
+  color: #193a29;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -.5px;
+}
+
+.governance-panel-intro p,
+.membership-copy p {
+  margin: 0;
+  color: #7b887f;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* HISTORY CARDS */
+
+.history-grid,
+.team-grid,
+.governors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
+}
+
+.history-card,
+.team-card {
+  position: relative;
+  min-height: 205px;
+  padding: 24px;
+  border: 1px solid #e8eee9;
+  border-radius: 6px;
+  background: #fff;
+  transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+}
+
+.history-card:hover,
+.team-card:hover,
+.governance-feature-card:hover {
+  transform: translateY(-4px);
+  border-color: #c7dfce;
+  box-shadow: 0 12px 30px rgba(23, 69, 42, .07);
+}
+
+.history-number {
+  position: absolute;
+  top: 19px;
+  right: 20px;
+  color: #d8e5dc;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.history-icon,
+.team-card-icon,
+.feature-card-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  background: #eaf4ee;
+  color: #258052;
+  font-size: 20px;
+}
+
+.history-card h5,
+.team-card h5,
+.governance-feature-card h5 {
+  margin: 0 0 10px;
+  color: #193a29;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.history-card p,
+.team-card p,
+.governance-feature-card p {
+  margin: 0;
+  color: #7b887f;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* TEAM */
+
+.team-card {
+  min-height: 235px;
+}
+
+.team-card-icon {
+  margin-bottom: 16px;
+}
+
+.team-card .team-role {
+  margin-bottom: 8px;
+  font-size: 9px;
+}
+
+/* GOVERNORS */
+
+.governors-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.governance-feature-card {
+  padding: 27px;
+  border: 1px solid #e8eee9;
+  border-radius: 6px;
+  transition: all .3s ease;
+}
+
+.governance-feature-card .feature-card-icon {
+  width: 48px;
+  height: 48px;
+  font-size: 22px;
+}
+
+.feature-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 15px;
+  border-top: 1px solid #edf1ed;
+  color: #278052;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* MEMBERSHIP */
+
+.membership-panel {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 15px 5px;
+}
+
+.membership-icon {
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: #eaf4ee;
+  color: #258052;
+  font-size: 31px;
+}
+
+.membership-copy {
+  flex: 1;
+}
+
+.membership-copy h4 {
+  font-size: 20px;
+}
+
+.membership-button {
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .about-section {
+    padding: 85px 0;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+
+  .about-visual {
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .about-image-main {
+    height: 400px;
+  }
+
+  .about-pillars {
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 75px;
+  }
+
+  .pillar-item:nth-child(2) {
+    border-right: 0;
+  }
+
+  .pillar-item:nth-child(3),
+  .pillar-item:nth-child(4) {
+    border-top: 1px solid #e9eee9;
+  }
+
+  .pillar-item:first-child {
+    padding-left: 19px;
+  }
+
+  .history-grid,
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .about-section {
+    padding: 70px 0;
+  }
+
+  .about-intro {
+    padding-bottom: 55px;
+  }
+
+  .about-title {
+    font-size: 39px;
+    letter-spacing: -1.5px;
+  }
+
+  .about-lead {
+    font-size: 15px;
+  }
+
+  .about-image-main {
+    height: 340px;
+  }
+
+  .about-image-overlay {
+    left: 10px;
+    bottom: 28px;
+    max-width: 270px;
+  }
+
+  .about-visual {
+    padding-right: 10px;
+    padding-bottom: 10px;
+  }
+
+  .about-pillars {
+    margin-bottom: 60px;
+  }
+
+  .pillar-item {
+    padding: 20px 12px;
+    gap: 10px;
+  }
+
+  .pillar-icon {
+    width: 37px;
+    height: 37px;
+    font-size: 17px;
+  }
+
+  .pillar-item h4 {
+    font-size: 12px;
+  }
+
+  .pillar-item p {
+    font-size: 10px;
+  }
+
+  .governance-heading-icon {
+    display: none;
+  }
+
+  .governance-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .governance-tab {
+    justify-content: flex-start;
+    padding: 13px;
+    font-size: 12px;
+  }
+
+  .governance-content {
+    padding: 23px 17px;
+  }
+
+  .history-grid,
+  .team-grid,
+  .governors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .history-card,
+  .team-card {
+    min-height: auto;
+  }
+
+  .membership-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .membership-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .about-title {
+    font-size: 34px;
+  }
+
+  .about-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .about-action-note {
+    padding-left: 3px;
+  }
+
+  .pillar-item {
+    flex-direction: column;
+  }
+
+  .governance-tab {
+    gap: 7px;
+    font-size: 11px;
+  }
+}
+
+/* ===========================================================
+   PROJECTS & IMPACT SECTION
+=========================================================== */
+
+.projects-section {
+  position: relative;
+  padding: 105px 0 100px;
+  overflow: hidden;
+  background: #f7f9f7;
+}
+
+.projects-section::before {
+  content: "";
+  position: absolute;
+  top: -220px;
+  left: -190px;
+  width: 470px;
+  height: 470px;
+  border-radius: 50%;
+  background: rgba(36, 126, 79, .035);
+  pointer-events: none;
+}
+
+.projects-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* HEADER */
+
+.projects-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 35px;
+  margin-bottom: 48px;
+}
+
+.projects-heading-content {
+  max-width: 720px;
+}
+
+.projects-section .section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: #278052;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.projects-section .eyebrow-line {
+  display: inline-block;
+  width: 27px;
+  height: 2px;
+  background: #278052;
+}
+
+.projects-title {
+  max-width: 680px;
+  margin: 0 0 17px;
+  color: #173629;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+}
+
+.projects-title span {
+  color: #278052;
+}
+
+.projects-intro {
+  max-width: 650px;
+  margin: 0;
+  color: #78847c;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.projects-header-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  padding-bottom: 5px;
+  color: #849087;
+  font-size: 11px;
+  text-align: right;
+}
+
+.projects-header-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dce9df;
+  border-radius: 50%;
+  background: #fff;
+  color: #278052;
+  font-size: 25px;
+}
+
+/* TOOLBAR */
+
+.projects-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 19px 22px;
+  border: 1px solid #e6ece7;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.projects-toolbar-label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.toolbar-overline {
+  color: #9aa49d;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.projects-toolbar-label strong {
+  color: #193b2a;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.project-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.project-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: #f5f8f5;
+  color: #718077;
+  font-size: 11px;
+  font-weight: 700;
+  transition: all .25s ease;
+}
+
+.project-filter-btn:hover {
+  border-color: #d7e7db;
+  background: #edf5ef;
+  color: #20754b;
+}
+
+.project-filter-btn.is-active {
+  border-color: #20754b;
+  background: #20754b;
+  color: #fff;
+}
+
+.filter-dot {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.ongoing-dot {
+  background: #e4ad49;
+}
+
+.completed-dot {
+  background: #54a77a;
+}
+
+.project-filter-btn.is-active .filter-dot {
+  background: #fff;
+}
+
+/* RESULTS BAR */
+
+.projects-results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 2px 17px;
+}
+
+.projects-results-text {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #77847b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.results-indicator {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #278052;
+}
+
+.projects-results-caption {
+  color: #a0aaa3;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+/* PROJECT GRID */
+
+.projects-grid {
+  align-items: stretch;
+}
+
+/*
+  Expected card structure:
+  .project-item
+    .project-card
+      .project-card-image
+      .project-card-body
+*/
+
+.project-item {
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.project-item.is-filter-hidden {
+  display: none !important;
+}
+
+.project-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e7ece8;
+  border-radius: 7px;
+  background: #fff;
+  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #d2e3d7;
+  box-shadow: 0 18px 40px rgba(20, 58, 35, .09);
+}
+
+/* IMAGE AREA */
+
+.project-card-image {
+  position: relative;
+  height: 235px;
+  overflow: hidden;
+  background: #e8eee9;
+}
+
+.project-card-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.project-card:hover .project-card-image img {
+  transform: scale(1.055);
+}
+
+.project-card-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, .02) 45%,
+    rgba(0, 0, 0, .25) 100%
+  );
+  pointer-events: none;
+}
+
+/* STATUS LABEL */
+
+.project-status {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 3px;
+  background: rgba(255,255,255,.96);
+  color: #27754b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  text-transform: uppercase;
+}
+
+.project-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #319b61;
+}
+
+.project-status.ongoing,
+.project-status[data-status="ongoing"] {
+  color: #a87825;
+}
+
+.project-status.ongoing::before,
+.project-status[data-status="ongoing"]::before {
+  background: #dba342;
+}
+
+.project-status.completed,
+.project-status[data-status="completed"] {
+  color: #27754b;
+}
+
+.project-status.completed::before,
+.project-status[data-status="completed"]::before {
+  background: #319b61;
+}
+
+/* CARD BODY */
+
+.project-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 23px 22px 21px;
+}
+
+.project-category {
+  display: inline-block;
+  margin-bottom: 11px;
+  color: #278052;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.project-title {
+  margin: 0 0 11px;
+  color: #193b2a;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.project-description {
+  margin: 0 0 20px;
+  color: #7c8980;
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.project-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #edf1ed;
+}
+
+.project-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #849087;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.project-meta i {
+  color: #278052;
+  font-size: 13px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #20754b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: gap .25s ease;
+}
+
+.project-link:hover {
+  gap: 12px;
+  color: #155b39;
+}
+
+/* EMPTY STATE */
+
+.projects-empty-state {
+  padding: 65px 20px;
+  border: 1px dashed #d8e4db;
+  border-radius: 7px;
+  background: #fff;
+  text-align: center;
+}
+
+.projects-empty-state[hidden] {
+  display: none !important;
+}
+
+.empty-state-icon {
+  width: 60px;
+  height: 60px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  background: #edf5ef;
+  color: #278052;
+  font-size: 25px;
+}
+
+.projects-empty-state h3 {
+  margin-bottom: 8px;
+  color: #193b2a;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.projects-empty-state p {
+  margin-bottom: 18px;
+  color: #849087;
+  font-size: 12px;
+}
+
+.empty-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 4px;
+  background: #20754b;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  transition: background .25s ease;
+}
+
+.empty-reset-btn:hover {
+  background: #155b39;
+}
+
+/* BOTTOM NOTE */
+
+.projects-bottom-note {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 35px;
+  padding: 21px 23px;
+  border-left: 3px solid #278052;
+  background: #edf4ef;
+}
+
+.projects-note-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #278052;
+  font-size: 19px;
+}
+
+.projects-bottom-note p {
+  margin: 0;
+  color: #68776d;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.projects-bottom-note strong {
+  color: #234a34;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .projects-section {
+    padding: 85px 0;
+  }
+
+  .projects-header {
+    align-items: flex-start;
+  }
+
+  .projects-header-side {
+    display: none;
+  }
+
+  .project-card-image {
+    height: 215px;
+  }
+}
+
+@media (max-width: 767px) {
+  .projects-section {
+    padding: 70px 0;
+  }
+
+  .projects-header {
+    margin-bottom: 30px;
+  }
+
+  .projects-title {
+    font-size: 37px;
+    letter-spacing: -1.2px;
+  }
+
+  .projects-intro {
+    font-size: 13px;
+  }
+
+  .projects-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .project-filter-bar {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .project-filter-btn {
+    padding: 11px 7px;
+    font-size: 10px;
+  }
+
+  .projects-results-caption {
+    display: none;
+  }
+
+  .project-card-image {
+    height: 225px;
+  }
+
+  .projects-bottom-note {
+    align-items: flex-start;
+    padding: 17px;
+  }
+}
+
+@media (max-width: 420px) {
+  .projects-title {
+    font-size: 32px;
+  }
+
+  .project-filter-bar {
+    gap: 5px;
+  }
+
+  .project-filter-btn {
+    gap: 5px;
+    font-size: 9px;
+  }
+
+  .project-card-body {
+    padding: 19px 17px;
+  }
+}
+
+      
+/* =========================================
+   UCSI PUBLICATIONS & RESOURCE LIBRARY
+========================================= */
+
+.publications-section {
+  padding: 110px 0 115px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.publications-section .publications-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 48px;
+}
+
+.publications-section .section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #16865e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.publications-section .pub-eyebrow-line {
+  width: 27px;
+  height: 2px;
+  background: #16865e;
+}
+
+.publications-section .section-heading {
+  max-width: 700px;
+  color: #15372d;
+  font-size: clamp(32px, 4vw, 47px);
+  line-height: 1.15;
+  letter-spacing: -1.8px;
+  font-weight: 750;
+  margin-bottom: 14px;
+}
+
+.publications-section .section-heading span {
+  color: #16865e;
+}
+
+.publications-section .publications-header p {
+  max-width: 580px;
+  color: #85918a;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.publications-section .pub-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 17px;
+  padding: 14px 20px;
+  background: #173c30;
+  border: 1px solid #173c30;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: .3s ease;
+}
+
+.publications-section .pub-explore-btn:hover {
+  background: #16865e;
+  border-color: #16865e;
+  transform: translateY(-3px);
+}
+
+/* FEATURED PUBLICATION */
+
+.publications-section .pub-featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 430px;
+  background: #f5f8f6;
+  border: 1px solid #e9efeb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 75px;
+}
+
+.publications-section .pub-featured-cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 430px;
+  padding: 45px;
+  background: #e9efeb;
+  overflow: hidden;
+}
+
+.publications-section .pub-cover-featured {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 390px;
+  min-height: 335px;
+  padding: 26px;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(60, 161, 116, .32), transparent 35%),
+    linear-gradient(145deg, #173e34, #09251f);
+  box-shadow: 0 22px 45px rgba(12, 48, 36, .2);
+  transform: rotate(-2deg);
+  transition: transform .5s ease;
+}
+
+.publications-section .pub-featured:hover .pub-cover-featured {
+  transform: rotate(0deg) translateY(-5px);
+}
+
+.publications-section .pub-cover-top,
+.publications-section .pub-cover-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.publications-section .pub-cover-top span:first-child {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.publications-section .pub-cover-main {
+  position: relative;
+  z-index: 1;
+}
+
+.publications-section .pub-cover-kicker {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.6px;
+  color: #9ed5b7;
+  margin-bottom: 15px;
+}
+
+.publications-section .pub-cover-main h3 {
+  max-width: 300px;
+  font-size: clamp(29px, 3vw, 43px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -1.8px;
+  margin-bottom: 20px;
+}
+
+.publications-section .pub-cover-divider {
+  width: 45px;
+  height: 2px;
+  background: #74c49b;
+  margin: 18px 0;
+}
+
+.publications-section .pub-cover-main p {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.publications-section .pub-featured-label {
+  position: absolute;
+  left: 22px;
+  top: 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  background: #fff;
+  color: #176d4c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.publications-section .pub-featured-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 55px;
+}
+
+.publications-section .pub-featured-overline,
+.publications-section .pub-small-label {
+  color: #16865e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.publications-section .pub-featured-details h3 {
+  color: #183a30;
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: -1.1px;
+  font-weight: 750;
+  margin: 17px 0;
+}
+
+.publications-section .pub-featured-details > p {
+  color: #7d8a83;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.publications-section .pub-info-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 19px 0;
+  border-top: 1px solid #e3ebe5;
+  border-bottom: 1px solid #e3ebe5;
+  margin-bottom: 25px;
+}
+
+.publications-section .pub-info-list > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #697a70;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.publications-section .pub-info-list i {
+  color: #16865e;
+  font-size: 14px;
+}
+
+.publications-section .pub-primary-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  gap: 25px;
+  padding: 14px 20px;
+  background: #173d30;
+  border: 1px solid #173d30;
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.publications-section .pub-primary-action:hover {
+  background: #16865e;
+  border-color: #16865e;
+  transform: translateY(-3px);
+}
+
+.publications-section .pub-featured-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #a3aea6;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-top: 30px;
+}
+
+/* COLLECTION HEADER */
+
+.publications-section .pub-collection-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+}
+
+.publications-section .pub-collection-heading h3 {
+  color: #19392f;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -.8px;
+  margin: 8px 0 0;
+}
+
+.publications-section .pub-collection-count {
+  color: #a3afa7;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* PUBLICATION GRID */
+
+.publications-section .pub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 100px;
+}
+
+.publications-section .pub-item {
+  min-width: 0;
+  background: white;
+  border: 1px solid #e8eee9;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.publications-section .pub-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 17px 40px rgba(17, 57, 43, .09);
+}
+
+/* PUBLICATION COVERS */
+
+.publications-section .pub-item-cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 240px;
+  padding: 23px;
+  color: white;
+  overflow: hidden;
+}
+
+.publications-section .pub-item-cover::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: -75px;
+  bottom: -100px;
+  border: 1px solid rgba(255,255,255,.17);
+  border-radius: 50%;
+  box-shadow: 0 0 0 25px rgba(255,255,255,.035),
+              0 0 0 50px rgba(255,255,255,.025);
+}
+
+.publications-section .pub-cover-blue {
+  background: linear-gradient(145deg, #285c86, #102e50);
+}
+
+.publications-section .pub-cover-green {
+  background: linear-gradient(145deg, #328467, #124536);
+}
+
+.publications-section .pub-cover-slate {
+  background: linear-gradient(145deg, #546b78, #263b49);
+}
+
+.publications-section .pub-item-cover-top,
+.publications-section .pub-item-cover-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.publications-section .pub-item-cover-top i {
+  font-size: 19px;
+}
+
+.publications-section .pub-item-cover-main {
+  position: relative;
+  z-index: 1;
+}
+
+.publications-section .pub-item-cover-main > span {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  opacity: .75;
+}
+
+.publications-section .pub-item-cover-main h4 {
+  max-width: 240px;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -.7px;
+  margin: 12px 0;
+}
+
+.publications-section .pub-item-cover-main .pub-cover-divider {
+  margin: 13px 0;
+}
+
+.publications-section .pub-item-cover-main p {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin: 0;
+}
+
+.publications-section .pub-item-details {
+  padding: 24px;
+}
+
+.publications-section .pub-item-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #9ba79f;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .8px;
+}
+
+.publications-section .pub-item-meta span:first-child {
+  color: #16865e;
+}
+
+.publications-section .pub-item-details h4 {
+  color: #19382f;
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 750;
+  margin: 17px 0 10px;
+}
+
+.publications-section .pub-item-details p {
+  min-height: 66px;
+  color: #839087;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.publications-section .pub-text-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: #176d4c;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: gap .3s ease;
+}
+
+.publications-section .pub-text-action:hover {
+  gap: 18px;
+}
+
+
+      /* -----------------------------------------------------------
+         8. PARTNERS MARQUEE SECTION
+      ----------------------------------------------------------- */
+      .partners-section {
+        background-color: var(--ucsi-white);
+        border-bottom: 1px solid var(--ucsi-hairline);
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+
+      .partners-marquee-viewport {
+        position: relative;
+        overflow: hidden;
+        width: 100%;
+        padding: 1rem 0;
+        mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+      }
+
+      .partners-marquee-track {
+        display: flex;
+        width: max-content;
+        animation: ucsiMarquee 28s linear infinite;
+      }
+
+      .partners-marquee-viewport:hover .partners-marquee-track {
+        animation-play-state: paused;
+      }
+
+      @keyframes ucsiMarquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+      }
+
+      .partners-group {
+        display: flex;
+        gap: 1.5rem;
+        padding-right: 1.5rem;
+      }
+
+      .partner-logo-card {
+        display: flex;
+        align-items: center;
+        gap: 0.85rem;
+        min-width: 260px;
+        padding: 1.15rem 1.35rem;
+        background-color: var(--ucsi-ivory);
+        border: 1px solid var(--ucsi-hairline);
+        border-radius: var(--ucsi-radius);
+        filter: grayscale(100%);
+        opacity: 0.8;
+        transition: filter 0.2s, opacity 0.2s, border-color 0.2s;
+      }
+
+      .partner-logo-card:hover {
+        filter: grayscale(0%);
+        opacity: 1;
+        border-color: var(--ucsi-blue);
+      }
+
+      
+/* ==========================================
+   UCSI EDITORIAL NEWS SECTION
+========================================== */
+
+.news-section {
+  position: relative;
+  padding: 110px 0 120px;
+  background: #f7f9f8;
+  overflow: hidden;
+}
+
+.news-section .news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  margin-bottom: 48px;
+}
+
+.news-section .section-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #16865e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 17px;
+}
+
+.news-section .eyebrow-line {
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background: #16865e;
+}
+
+.news-section .section-heading {
+  max-width: 680px;
+  color: #102c29;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 750;
+  letter-spacing: -1.8px;
+  line-height: 1.13;
+  margin-bottom: 15px;
+}
+
+.news-section .section-heading span {
+  color: #16865e;
+}
+
+.news-section .news-heading-content p {
+  max-width: 570px;
+  color: #788681;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.news-section .news-view-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 20px;
+  border: 1px solid #dce6e1;
+  border-radius: 5px;
+  color: #173d32;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: .3s ease;
+}
+
+.news-section .news-view-all:hover {
+  background: #123d31;
+  border-color: #123d31;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* FEATURED STORY */
+
+.news-section .news-featured {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  min-height: 430px;
+  background: #fff;
+  border: 1px solid #e9efeb;
+  border-radius: 9px;
+  overflow: hidden;
+  margin-bottom: 75px;
+  transition: box-shadow .4s ease;
+}
+
+.news-section .news-featured:hover {
+  box-shadow: 0 22px 55px rgba(17, 57, 43, .09);
+}
+
+.news-section .news-featured-image {
+  position: relative;
+  min-height: 430px;
+  overflow: hidden;
+}
+
+.news-section .news-featured-image img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  transition: transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.news-section .news-featured:hover .news-featured-image img {
+  transform: scale(1.055);
+}
+
+.news-section .featured-image-label {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  padding: 10px 14px;
+  background: #16865e;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.news-section .news-featured-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 45px;
+}
+
+.news-section .news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px;
+  color: #99a49e;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .9px;
+  line-height: 1.6;
+}
+
+.news-section .news-category {
+  color: #16865e;
+}
+
+.news-section .news-meta-dot {
+  width: 4px;
+  height: 4px;
+  background: #c4d0c9;
+  border-radius: 50%;
+}
+
+.news-section .news-featured-content h3 {
+  color: #16372e;
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 750;
+  letter-spacing: -1px;
+  line-height: 1.3;
+  margin: 23px 0 16px;
+}
+
+.news-section .news-featured-content > p {
+  color: #7b8982;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.news-section .news-read-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #176c4d;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.news-section .news-read-link:hover {
+  color: #0b392a;
+  gap: 17px;
+}
+
+.news-section .featured-index {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 42px;
+  color: #a0aca5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.news-section .featured-index > span:first-child {
+  color: #16865e;
+  font-size: 15px;
+}
+
+.news-section .featured-index-line {
+  width: 35px;
+  height: 1px;
+  background: #dce5df;
+}
+
+/* RECENT STORIES HEADER */
+
+.news-section .news-list-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.news-section .news-list-eyebrow {
+  color: #16865e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.news-section .news-list-header h3 {
+  color: #17372f;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -.8px;
+  margin: 8px 0 0;
+}
+
+.news-section .news-count {
+  color: #9ca9a1;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* NEWS GRID */
+
+.news-section .news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.news-section .news-item {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #e9efeb;
+  border-radius: 7px;
+  overflow: hidden;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.news-section .news-item:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(17, 57, 43, .08);
+}
+
+.news-section .news-item-image {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #e6ede8;
+}
+
+.news-section .news-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.news-section .news-item:hover .news-item-image img {
+  transform: scale(1.07);
+}
+
+.news-section .news-image-arrow {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  color: #176c4d;
+  border-radius: 50%;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: .35s ease;
+}
+
+.news-section .news-item:hover .news-image-arrow {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.news-section .news-item-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 25px 24px 26px;
+}
+
+.news-section .news-item-content .news-meta {
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 9px;
+}
+
+.news-section .news-item-content h4 {
+  color: #19382f;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.45;
+  letter-spacing: -.4px;
+  margin: 17px 0 12px;
+}
+
+.news-section .news-item-content p {
+  color: #839088;
+  font-size: 13px;
+  line-height: 1.85;
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+.news-section .news-item-content .news-read-link {
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .news-section {
+    padding: 85px 0;
+  }
+
+  .news-section .news-featured {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-section .news-featured-content {
+    padding: 30px;
+  }
+
+  .news-section .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .news-section {
+    padding: 70px 0;
+  }
+
+  .news-section .news-header {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-bottom: 35px;
+  }
+
+  .news-section .section-heading {
+    font-size: 34px;
+    letter-spacing: -1.2px;
+  }
+
+  .news-section .news-featured {
+    grid-template-columns: 1fr;
+    margin-bottom: 55px;
+  }
+
+  .news-section .news-featured-image {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
+  .news-section .news-featured-content {
+    padding: 30px 24px;
+  }
+
+  .news-section .news-featured-content h3 {
+    font-size: 25px;
+  }
+
+  .news-section .featured-index {
+    margin-top: 30px;
+  }
+
+  .news-section .news-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .news-section .news-list-header h3 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 480px) {
+  .news-section .section-heading {
+    font-size: 30px;
+  }
+
+  .news-section .news-featured-content {
+    padding: 25px 20px;
+  }
+
+  .news-section .news-item-content {
+    padding: 22px 20px;
+  }
+
+  .news-section .news-item-content h4 {
+    font-size: 18px;
+  }
+}
+
+      /* -----------------------------------------------------------
+         10. FOOTER & CONTACT SECTION
+      ----------------------------------------------------------- */
+      .ucsi-footer {
+        background-color: #0F172A;
+        color: #F8FAFC;
+      }
+
+      .footer-contact-band {
+        padding-top: 5.5rem;
+        padding-bottom: 5rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .footer-contact-form-panel {
+        background-color: var(--ucsi-white);
+        color: var(--ucsi-charcoal);
+        border-radius: var(--ucsi-radius);
+        padding: 2.25rem;
+        box-shadow: var(--ucsi-shadow-md);
+      }
+
+      .footer-info-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .footer-info-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.85rem;
+        margin-bottom: 1.25rem;
+        color: #E2E8F0;
+      }
+
+      .footer-info-list i {
+        color: #60A5FA;
+        font-size: 1.2rem;
+        margin-top: 0.1rem;
+      }
+
+      .footer-social-btn {
+        width: 40px;
+        height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: var(--ucsi-radius);
+        color: #FFFFFF;
+        background: transparent;
+        transition: background-color 0.18s, border-color 0.18s;
+      }
+
+      .footer-social-btn:hover {
+        background-color: var(--ucsi-blue);
+        border-color: var(--ucsi-blue);
+        color: #FFFFFF;
+      }
+
+      .footer-main-band {
+        padding-top: 4.5rem;
+        padding-bottom: 4rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .footer-col-title {
+        font-size: 0.8125rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #93C5FD;
+        margin-bottom: 1.25rem;
+      }
+
+      .footer-links-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+/* Compact Silicon Gradient Impact Section */
+.impact-section {
+    padding: 45px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.impact-card {
+    position: relative;
+    min-height: 145px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 22px 24px;
+    border-radius: 16px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            125deg,
+            rgba(255,255,255,0.98) 0%,
+            rgba(239,246,255,0.95) 45%,
+            rgba(245,240,255,0.96) 100%
+        );
+
+    border: 1px solid rgba(148, 163, 184, 0.22);
+
+    box-shadow:
+        0 5px 20px rgba(30, 64, 175, 0.045),
+        inset 0 1px 0 rgba(255,255,255,0.9);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+/* Soft silicon light reflection */
+.impact-card::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: -55px;
+    top: -75px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(147, 197, 253, 0.22),
+        rgba(196, 181, 253, 0.08) 50%,
+        transparent 72%
+    );
+    pointer-events: none;
+}
+
+.impact-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 12px 28px rgba(59, 130, 246, 0.09),
+        0 0 18px rgba(167, 139, 250, 0.08);
+}
+
+.impact-icon-box {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+
+    background: linear-gradient(
+        135deg,
+        #dbeafe,
+        #e9e5ff
+    );
+
+    border: 1px solid rgba(147, 197, 253, 0.35);
+    color: #345b9c;
+    font-size: 20px;
+}
+
+.impact-content {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.impact-number {
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -1.3px;
+    color: #172b4d;
+    margin-bottom: 5px;
+}
+
+.impact-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #334155;
+    margin: 0 0 3px;
+}
+
+.impact-desc {
+    font-size: 11px;
+    color: #64748b;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Mobile layout */
+@media (max-width: 767px) {
+    .impact-section {
+        padding: 32px 0;
+    }
+
+    .impact-card {
+        min-height: 115px;
+        padding: 17px 18px;
+        gap: 15px;
+    }
+
+    .impact-icon-box {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .impact-number {
+        font-size: 27px;
+    }
+}
+
+
+      .footer-links-list li {
+        margin-bottom: 0.65rem;
+      }
+
+      .footer-links-list a,
+      .footer-links-list button {
+        color: #CBD5E1;
+        text-decoration: none;
+        font-size: 0.9375rem;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        text-align: left;
+      }
+
+      .footer-links-list a:hover,
+      .footer-links-list button:hover {
+        color: #FFFFFF;
+        text-decoration: underline;
+      }
+
+      .footer-bottom-band {
+        padding-top: 1.75rem;
+        padding-bottom: 1.75rem;
+        font-size: 0.875rem;
+        color: #94A3B8;
+      }
+
+      .footer-legal-btn {
+        background: transparent;
+        border: 0;
+        padding: 0;
+        color: #94A3B8;
+        font-size: 0.875rem;
+        text-decoration: underline;
+      }
+
+      .footer-legal-btn:hover {
+        color: #FFFFFF;
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        border-color: var(--ucsi-blue);
+        box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.2);
+      }
+
+      .invalid-feedback-ucsi {
+        display: none;
+        font-size: 0.8125rem;
+        color: #DC2626;
+        margin-top: 0.3rem;
+      }
+
+      .is-invalid + .invalid-feedback-ucsi,
+      .invalid-feedback-ucsi.is-visible {
+        display: block;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .partners-marquee-track, .preloader-logo-img { animation: none !important; }
+      }
+    </style>
+  </head>
+  <body class="preloader-active">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===========================================================
+         INITIAL PRELOADER
+    ============================================================ -->
+    <div
+      id="ucsi-preloader"
+      role="status"
+      aria-live="polite"
+      aria-label="Loading United Community Support Initiative homepage"
+    >
+      <div class="preloader-inner">
+        <img
+          src="logo.jpeg"
+          class="preloader-logo-img"
+          alt="UCSI Logo"
+          referrerpolicy="no-referrer"
+        />
+        <div class="preloader-progress-track" aria-hidden="true">
+          <div id="preloader-progress-bar" class="preloader-progress-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===========================================================
+         STICKY TOP NAVIGATION BAR
+    ============================================================ -->
+    <header id="site-header" class="site-header">
+      <div class="container">
+        <nav class="navbar-ucsi" aria-label="Main navigation">
+          <a
+            href="#hero"
+            class="brand-lockup"
+            aria-label="United Community Support Initiative (UCSI) — Home"
+          >
+            <img
+              src="logo.jpeg"
+              class="brand-logo-img"
+              alt="UCSI Emblem"
+              referrerpolicy="no-referrer"
+            />
+            <span class="brand-text-col">
+              <span class="brand-title-text">UNITED</span>
+              <span class="brand-sub-text">Community Support Initiative</span>
+            </span>
+          </a>
+
+          <ul class="desktop-nav">
+            <li class="nav-item-ucsi">
+              <a class="nav-link-ucsi is-active" href="#hero">Home</a>
+            </li>
+
+            <li class="nav-item-ucsi has-dropdown">
+              <a
+                class="nav-link-ucsi"
+                href="#about"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                About Us <i class="bi bi-chevron-down small" aria-hidden="true"></i>
+              </a>
+              <div class="nav-dropdown-panel" role="menu">
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="history" role="menuitem">History</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="governors" role="menuitem">Our Governors</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="governors" role="menuitem">Team</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="members" role="menuitem">Members</a>
+              </div>
+            </li>
+            
+             <li class="nav-item-ucsi">
+              <a class="nav-link-ucsi" href="#programmes">Our Programmes</a>
+            </li>
+
+            <li class="nav-item-ucsi">
+              <a class="nav-link-ucsi" href="#girls-unit">P2P Girls</a>
+            </li>
+
+            <li class="nav-item-ucsi">
+              <a class="nav-link-ucsi" href="#news">News &amp; Updates</a>
+            </li>
+
+            <li class="nav-item-ucsi">
+              <a class="nav-link-ucsi" href="#contact">Contact Us</a>
+            </li>
+          </ul>
+
+          <div class="nav-cta-group">
+            <button
+              type="button"
+              class="btn btn-nav-member"
+              data-bs-toggle="modal"
+              data-bs-target="#memberModal"
+            >
+              Join Us
+            </button>
+            <button
+              type="button"
+              class="btn btn-nav-donate"
+              data-bs-toggle="modal"
+              data-bs-target="#donateModal"
+            >
+              Donate
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileNavDrawer"
+            aria-controls="mobileNavDrawer"
+            aria-label="Open navigation menu"
+          >
+            <i class="bi bi-list fs-4" aria-hidden="true"></i>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div
+      class="offcanvas offcanvas-end offcanvas-ucsi"
+      tabindex="-1"
+      id="mobileNavDrawer"
+      aria-labelledby="mobileNavDrawerLabel"
+    >
+      <div class="offcanvas-header border-bottom">
+        <div class="d-flex align-items-center gap-2" id="mobileNavDrawerLabel">
+          <img
+            src="logo.jpeg"
+            style="width: 36px; height: 36px; object-fit: contain;"
+            alt="Logo"
+          />
+          <span class="fw-bold text-dark">UNITED Menu</span>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column justify-content-between">
+        <ul class="mobile-nav-list">
+          <li class="mobile-nav-item">
+            <a href="#hero" class="mobile-nav-link" data-mobile-nav-close>Home</a>
+          </li>
+          <li class="mobile-nav-item">
+            <button
+              type="button"
+              class="mobile-nav-link"
+              data-mobile-accordion="mobile-about-sub"
+              aria-expanded="false"
+            >
+              <span>About Us</span>
+              <i class="bi bi-chevron-down small" aria-hidden="true"></i>
+            </button>
+            <div id="mobile-about-sub" class="mobile-submenu">
+              <a class="nav-dropdown-item" href="#about-governance" data-gov-target="history" role="menuitem">History</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="governors" role="menuitem">Our Governors</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="governors" role="menuitem">Team</a>
+                <a class="nav-dropdown-item" href="#about-governance" data-gov-target="members" role="menuitem">Members</a>
+            </div>
+          </li>
+          
+          <li class="mobile-nav-item">
+            <a href="#programmes" class="mobile-nav-link" data-mobile-nav-close>Programmes</a>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#girls-unit" class="mobile-nav-link" data-mobile-nav-close>P2P Girls</a>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#news" class="mobile-nav-link" data-mobile-nav-close>News &amp; Updates</a>
+          </li>
+          <li class="mobile-nav-item">
+            <a href="#contact" class="mobile-nav-link" data-mobile-nav-close>Contact Us</a>
+          </li>
+        </ul>
+
+        <div class="d-grid gap-2 pt-4">
+          <button
+            type="button"
+            class="btn btn-outline-primary"
+            data-bs-dismiss="offcanvas"
+            data-bs-toggle="modal"
+            data-bs-target="#memberModal"
+          >
+            Join Us
+          </button>
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-bs-dismiss="offcanvas"
+            data-bs-toggle="modal"
+            data-bs-target="#donateModal"
+          >
+            Donate
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- ===========================================================
+           HERO SECTION (Advanced 3D Cinematic Slider)
+      ============================================================ -->
+      <section
+        id="hero"
+        class="hero-section"
+        aria-label="UCSI three core pillars"
+      >
+        <button type="button" id="hero-prev-btn" class="hero-nav-arrow hero-prev-btn" aria-label="Previous slide">
+          <i class="bi bi-chevron-left" aria-hidden="true"></i>
+        </button>
+        <button type="button" id="hero-next-btn" class="hero-nav-arrow hero-next-btn" aria-label="Next slide">
+          <i class="bi bi-chevron-right" aria-hidden="true"></i>
+        </button>
+
+        <div id="hero-bg-media" class="hero-bg-media">
+          <img
+            id="hero-bg-img"
+            src="src/assets/images/1778261255250.PNG"
+            alt="Nigerian community development workshop and skills training"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+        <div class="hero-scrim"></div>
+
+        <div class="container">
+          <div id="hero-content-wrap" class="hero-content-wrap">
+            <h1 id="hero-headline" class="hero-headline">
+              Empowering People Through Skills and Opportunities.
+            </h1>
+            <p id="hero-desc" class="hero-description">
+              We believe that practical skills and meaningful opportunities can transform lives.
+              Through skill acquisition and capacity-building initiatives, we support individuals in
+              developing the knowledge and abilities needed to build sustainable livelihoods.
+            </p>
+            <div class="hero-cta-group">
+              <a id="hero-cta-btn" href="#projects" class="btn btn-hero-primary ucsi-tactile-btn" data-project-jump="all">
+                Explore Our Programs <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+              </a>
+              <a href="#about" class="btn btn-hero-outline ucsi-tactile-btn">
+                Learn About UCSI
+              </a>
+            </div>
+
+            <div class="hero-slider-indicators" role="tablist" aria-label="Hero slides">
+              <button type="button" class="hero-dot-btn is-active" data-hero-goto="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+              <button type="button" class="hero-dot-btn" data-hero-goto="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+              <button type="button" class="hero-dot-btn" data-hero-goto="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===========================================================
+           IMPACT STATISTICS SECTION
+      ============================================================ -->
+      
+<section id="impact" class="impact-section" aria-label="Impact snapshot">
+  <div class="container">
+
+    <div class="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-2 mb-3">
+      <div>
+        <span class="section-eyebrow mb-1">Community Footprint</span>
+        <h2 class="h4 font-heading mb-0">Our Impact at a Glance</h2>
+      </div>
+      <p class="text-muted small mb-0">
+        Sample demonstration figures — not verified organizational totals.
+      </p>
+    </div>
+
+    <div class="row g-3" id="impact-counters-row">
+
+      <div class="col-md-4">
+        <div class="impact-card">
+          <div class="impact-icon-box">
+            <i class="bi bi-people"></i>
+          </div>
+          <div class="impact-content">
+            <div class="impact-number" data-counter-target="85" data-counter-suffix="+">85+</div>
+            <h3 class="impact-title">Lives Reached</h3>
+            <p class="impact-desc">Individuals positively impacted.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="impact-card">
+          <div class="impact-icon-box">
+            <i class="bi bi-geo-alt"></i>
+          </div>
+          <div class="impact-content">
+            <div class="impact-number" data-counter-target="18" data-counter-suffix="/36">18/36</div>
+            <h3 class="impact-title">States Covered</h3>
+            <p class="impact-desc">Our geographical reach across Nigeria.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="impact-card">
+          <div class="impact-icon-box">
+            <i class="bi bi-heart-pulse"></i>
+          </div>
+          <div class="impact-content">
+            <div class="impact-number" data-counter-target="72" data-counter-suffix="+">72+</div>
+            <h3 class="impact-title">Beneficiaries</h3>
+            <p class="impact-desc">People supported through our activities.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ===========================================================
+     ABOUT UCSI SECTION & GOVERNANCE
+=========================================================== -->
+<section id="about" class="about-section">
+  <div class="container">
+
+    <!-- ABOUT INTRODUCTION -->
+    <div class="about-intro">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <div class="about-content">
+            <span class="section-eyebrow">
+              <span class="eyebrow-line"></span>
+              WHO WE ARE
+            </span>
+
+            <h2 class="about-title">
+              Building Stronger Communities.
+              <span>Creating Lasting Change.</span>
+            </h2>
+
+            <p class="about-lead">
+              The United Community Support Initiative (UCSI) was established to address systemic inequalities and barriers faced by marginalized communities.             </p>
+
+            <p class="about-description">
+              Recognizing that many individuals lack access to education, healthcare, economic opportunities, and social inclusion, the initiative aims to bridge these gaps through collective action. The Initiative emphasizes community-driven solutions, equipping people with the skills, resources, and confidence to overcome challenges and thrive. Its roots lie in the belief that empowered communities are the foundation for sustainable development, social justice, and lasting change.            
+            </p>
+
+            <div class="about-actions">
+              <!-- <a href="#about-governance"
+                 class="btn btn-about-primary"
+                 data-gov-target="history">
+                Discover Our Organization
+                <i class="bi bi-arrow-down-right"></i>
+              </a> -->
+
+              <!-- <div class="about-action-note">
+                <i class="bi bi-globe-africa"></i>
+                <span>Community-driven development</span>
+              </div> -->
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="about-visual">
+
+            <div class="about-image-main">
+              <img
+                src="src/assets/images/1777424699881.PNG"
+                alt="Community leaders discussing development initiatives"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+
+            <div class="about-image-overlay">
+              <div class="overlay-icon">
+                <i class="bi bi-people-fill"></i>
+              </div>
+              <div>
+                <strong>People at the Centre</strong>
+                <span>Empowering communities through action.</span>
+              </div>
+            </div>
+
+            <div class="about-visual-accent"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+      <!-- ===========================================================
+           PROJECTS & IMPACT SECTION
+      ============================================================ -->
+      
+      
+<!-- ===========================================================
+     GIRLS UNIT
+=========================================================== -->
+<section id="girls-unit" class="girls-unit-section" aria-labelledby="girls-unit-title">
+  <div class="container">
+    <div class="girls-unit-layout">
+      <div class="girls-unit-copy">
+        <span class="girls-unit-eyebrow">
+          <span class="girls-unit-eyebrow-line"></span>
+          INCLUSION • OPPORTUNITY • POSSIBILITY
+        </span>
+
+        <h2 id="girls-unit-title" class="girls-unit-title">
+          Creating room for every girl
+          <span>to learn, lead and thrive.</span>
+        </h2>
+
+        <p class="girls-unit-lead">
+          The UCSI Girls Unit is a dedicated space within the organization’s
+          community-development work, focused on encouraging girls to recognize
+          their potential, build confidence and access opportunities that can
+          help shape their futures.
+        </p>
+
+        <p class="girls-unit-description">
+          We believe every girl deserves to be heard, supported and equipped
+          with the knowledge and practical skills to make informed choices.
+          Through awareness, learning and community engagement, the Girls Unit
+          aims to promote positive development and meaningful participation.
+        </p>
+
+        <a href="p2p-girls.html" class="girls-unit-cta">
+          Connect with the Girls Unit
+          <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="girls-unit-visual">
+        <div class="girls-unit-visual-top">
+          <span class="girls-unit-kicker">OUR COMMITMENT</span>
+          <span class="girls-unit-mark" aria-hidden="true"><i class="bi bi-stars"></i></span>
+        </div>
+        <p class="girls-unit-statement">
+          “A stronger community is one where girls have the confidence,
+          support and opportunity to shape what comes next.”
+        </p>
+        <div class="girls-unit-visual-bottom">
+          <span class="girls-unit-bottom-rule"></span>
+          <span>GIRLS UNIT · UCSI</span>
+        </div>
+        <div class="girls-unit-orbit girls-unit-orbit-one" aria-hidden="true"></div>
+        <div class="girls-unit-orbit girls-unit-orbit-two" aria-hidden="true"></div>
+      </div>
+    </div>
+
+  
+  </div>
+</section>
+
+
+      <!-- ===========================================================
+           programmes & GALLERY SECTION
+      ============================================================ -->
+
+<section id="programmes" class="programmes-section">
+  <div class="container">
+
+    <!-- SECTION INTRO -->
+    <div class="programmes-header">
+      <div>
+
+
+<!-- PUBLICATION GALLERY SECTION -->
+<section class="publication-gallery-section" id="publication-gallery">
+    <div class="gallery-container">
+
+        <!-- SECTION HEADING -->
+        <div class="gallery-heading">
+            <div class="gallery-heading-content">
+                <span class="section-eyebrow">OUR PROGRAMMES IN ACTION</span>
+                <h2>Creating Change, One Community at a Time</h2>
+                <p>
+                    Explore the programmes, initiatives, and community-driven activities through which UCSI empowers individuals, strengthens communities, and creates lasting impact.
+                </p>
+            </div>
+
+            <div class="gallery-controls">
+                <button type="button" id="galleryPrev" aria-label="Previous images">
+                    <i class="bi bi-arrow-left"></i>
+                </button>
+
+                <button type="button" id="galleryNext" aria-label="Next images">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- GALLERY CAROUSEL -->
+        <div class="pub-carousel-row" id="pubCarousel">
+
+            <!-- FEATURED IMAGE -->
+            <div class="pub-carousel-item pub-main-item">
+                <div class="pub-carousel-card pub-carousel-main" data-gallery-index="0">
+                    <img src="src/assets/images/1778261255250.PNG"
+                         class="pub-carousel-image"
+                         alt="Vocational Training">
+
+                    <div class="pub-carousel-overlay">
+                        <span class="pub-carousel-number">01 / 08</span>
+                        <h3>Vocational Training</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMAGE 2 -->
+            <div class="pub-carousel-item pub-small-item">
+                <div class="pub-carousel-card" data-gallery-index="1">
+                    <img src="src/assets/images/1777459157436.PNG"
+                         class="pub-carousel-image"
+                         alt="Tree Planting">
+
+                    <div class="pub-carousel-overlay">
+                        <span class="pub-carousel-number">02 / 08</span>
+                        <h3>Tree Planting</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMAGE 3 -->
+            <div class="pub-carousel-item pub-small-item">
+                <div class="pub-carousel-card" data-gallery-index="2">
+                    <img src="src/assets/images/20260423_154220.jpg"
+                         class="pub-carousel-image"
+                         alt="Humanitarian Relief">
+
+                    <div class="pub-carousel-overlay">
+                        <span class="pub-carousel-number">03 / 08</span>
+                        <h3>Humanitarian Relief</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMAGE 4 -->
+            <div class="pub-carousel-item pub-small-item">
+                <div class="pub-carousel-card" data-gallery-index="3">
+                    <img src="src/assets/images/1777424699881.PNG"
+                         class="pub-carousel-image"
+                         alt="Town Hall Planning">
+
+                    <div class="pub-carousel-overlay">
+                        <span class="pub-carousel-number">04 / 08</span>
+                        <h3>Town Hall Planning</h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMAGE 5 -->
+            <div class="pub-carousel-item pub-small-item">
+                <div class="pub-carousel-card" data-gallery-index="4">
+                    <img src="src/assets/images/ucsi_project_youth_nigeria_1796824782473.jpg"
+                         class="pub-carousel-image"
+                         alt="Youth Leadership">
+
+                    <div class="pub-carousel-overlay">
+                        <span class="pub-carousel-number">05 / 08</span>
+                        <h3>Youth Leadership</h3>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- CAROUSEL FOOTER -->
+        <div class="gallery-footer">
+            <span id="pubCarouselCounter">01 — 05</span>
+
+            <div class="gallery-progress">
+                <div id="pubCarouselProgress"></div>
+            </div>
+
+            <span class="gallery-footer-label">UCSI FIELD STORIES</span>
+        </div>
+
+    </div>
+</section>
+
+
+<style>
+/* =========================================
+   PUBLICATION GALLERY
+========================================= */
+
+.publication-gallery-section {
+    width: 100%;
+    padding: 90px 0;
+    background: #f8f9f7;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* FIXED WIDTH CONTAINER */
+.publication-gallery-section .gallery-container {
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.gallery-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.gallery-heading-content {
+    max-width: 650px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: #b28a35;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.gallery-heading-content h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.15;
+    color: #17251d;
+    font-weight: 700;
+    margin: 0 0 14px;
+}
+
+.gallery-heading-content p {
+    font-size: 15px;
+    color: #6d766f;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* =========================================
+   NAVIGATION BUTTONS
+========================================= */
+
+.gallery-controls {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.gallery-controls button {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #dce2dc;
+    background: #fff;
+    color: #183c2a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-controls button:hover {
+    background: #183c2a;
+    color: #fff;
+    border-color: #183c2a;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   CAROUSEL
+========================================= */
+
+.pub-carousel-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.pub-carousel-item {
+    min-width: 0;
+    height: 390px;
+}
+
+.pub-carousel-card {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    background: #e8ebe7;
+}
+
+.pub-carousel-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.pub-carousel-card:hover .pub-carousel-image {
+    transform: scale(1.07);
+}
+
+/* =========================================
+   IMAGE OVERLAY
+========================================= */
+
+.pub-carousel-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.82),
+        rgba(0, 0, 0, 0.05) 75%
+    );
+    color: #fff;
+}
+
+.pub-carousel-number {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    color: #e6c477;
+    margin-bottom: 9px;
+}
+
+.pub-carousel-overlay h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.pub-main-item .pub-carousel-overlay h3 {
+    font-size: 24px;
+}
+
+/* =========================================
+   CAROUSEL FOOTER
+========================================= */
+
+.gallery-footer {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+#pubCarouselCounter {
+    color: #183c2a;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.gallery-progress {
+    flex: 1;
+    height: 2px;
+    background: #dce2dc;
+    overflow: hidden;
+}
+
+#pubCarouselProgress {
+    width: 20%;
+    height: 100%;
+    background: #b28a35;
+    transition: width 0.4s ease;
+}
+
+.gallery-footer-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #7b847d;
+    white-space: nowrap;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 992px) {
+    .pub-carousel-row {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .pub-carousel-item {
+        height: 320px;
+    }
+
+    .pub-carousel-item:nth-child(n+4) {
+        display: none;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+    .publication-gallery-section {
+        padding: 60px 0;
+    }
+
+    .publication-gallery-section .gallery-container {
+        width: calc(100% - 30px);
+    }
+
+    .gallery-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gallery-heading-content h2 {
+        font-size: 31px;
+    }
+
+    .gallery-heading-content p {
+        font-size: 14px;
+    }
+
+    .pub-carousel-row {
+        display: flex;
+        overflow: hidden;
+        gap: 12px;
+    }
+
+    .pub-carousel-item {
+        display: block !important;
+        flex: 0 0 85%;
+        height: 330px;
+    }
+
+    .pub-main-item {
+        flex-basis: 85%;
+    }
+
+    .pub-carousel-overlay {
+        padding: 18px;
+    }
+
+    .pub-carousel-overlay h3,
+    .pub-main-item .pub-carousel-overlay h3 {
+        font-size: 20px;
+    }
+
+    .gallery-footer {
+        gap: 12px;
+    }
+
+    .gallery-footer-label {
+        font-size: 9px;
+    }
+}
+</style>
+
+
+<script>
+/* =========================================
+   PUBLICATION GALLERY CAROUSEL
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const carousel = document.getElementById("pubCarousel");
+    const prevBtn = document.getElementById("galleryPrev");
+    const nextBtn = document.getElementById("galleryNext");
+    const counter = document.getElementById("pubCarouselCounter");
+    const progress = document.getElementById("pubCarouselProgress");
+
+    if (!carousel || !prevBtn || !nextBtn) return;
+
+    const items = Array.from(
+        carousel.querySelectorAll(".pub-carousel-item")
+    );
+
+    let currentIndex = 0;
+
+    function updateGallery() {
+
+        const item = items[currentIndex];
+
+        if (!item) return;
+
+        carousel.scrollTo({
+            left: item.offsetLeft - carousel.offsetLeft,
+            behavior: "smooth"
+        });
+
+        counter.textContent =
+            String(currentIndex + 1).padStart(2, "0") +
+            " — " +
+            String(items.length).padStart(2, "0");
+
+        progress.style.width =
+            ((currentIndex + 1) / items.length * 100) + "%";
+    }
+
+    nextBtn.addEventListener("click", function () {
+        currentIndex = (currentIndex + 1) % items.length;
+        updateGallery();
+    });
+
+    prevBtn.addEventListener("click", function () {
+        currentIndex = (currentIndex - 1 + items.length) % items.length;
+        updateGallery();
+    });
+
+    items.forEach(function (item, index) {
+        item.addEventListener("click", function () {
+            currentIndex = index;
+            updateGallery();
+        });
+    });
+
+    updateGallery();
+
+});
+</script>
+
+
+  </div>
+</section>
+
+      <!-- ===========================================================
+           PARTNERS MARQUEE SECTION
+      ============================================================ -->
+
+<!-- ==========================================================
+     PARTNERS AND COLLABORATORS
+=========================================================== -->
+
+<section id="partners" class="partners-section">
+
+    <div class="container mb-4">
+        <span class="section-eyebrow">Working Together</span>
+
+        <h2 class="section-heading">
+            Our Partners and Collaborators.
+        </h2>
+
+        <p class="text-secondary mb-0">
+            Placeholder demonstration partner organizations across Nigeria.
+        </p>
+    </div>
+
+
+    <div class="partners-marquee-viewport">
+
+        <!-- ==================================================
+             TOP ROW: MOVES LEFT
+        =================================================== -->
+
+        <div class="partners-marquee-track partners-track-left">
+
+            <!-- Original group -->
+            <div class="partners-group">
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-building"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Community Development Network</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-tree"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Green Future Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-mortarboard"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Skills for Tomorrow Foundation</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-heart-pulse"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Health and Hope Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-globe"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Social Impact Alliance</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Duplicate group -->
+            <div class="partners-group" aria-hidden="true">
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-building"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Community Development Network</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-tree"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Green Future Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-mortarboard"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Skills for Tomorrow Foundation</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-heart-pulse"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Health and Hope Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-globe"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Social Impact Alliance</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ==================================================
+             BOTTOM ROW: MOVES RIGHT
+        =================================================== -->
+
+        <div class="partners-marquee-track partners-track-right">
+
+            <!-- Original group -->
+            <div class="partners-group">
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-lightbulb"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Innovation Support Network</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-book"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Education Advancement Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-recycle"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Sustainable Communities Project</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-people"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Youth Empowerment Alliance</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-globe-americas"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Global Development Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Duplicate group -->
+            <div class="partners-group" aria-hidden="true">
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-lightbulb"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Innovation Support Network</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-book"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Education Advancement Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-recycle"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Sustainable Communities Project</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-people"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Youth Empowerment Alliance</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+                <div class="partner-logo-card">
+                    <i class="bi bi-globe-americas"></i>
+                    <div class="partner-info">
+                        <div class="partner-name">Global Development Initiative</div>
+                        <div class="partner-type">Placeholder Partner</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================================
+     PARTNERS STYLES
+=========================================================== -->
+
+<style>
+
+/* SECTION */
+
+.partners-section {
+    position: relative;
+    padding: 65px 0 75px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 50%,
+            rgba(147, 197, 253, 0.10),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 50%,
+            rgba(196, 181, 253, 0.10),
+            transparent 45%
+        ),
+        #ffffff;
+}
+
+.partners-section .section-heading {
+    color: #172b4d;
+    font-weight: 750;
+    letter-spacing: -1px;
+    margin: 8px 0;
+}
+
+
+/* MARQUEE VIEWPORT */
+
+.partners-marquee-viewport {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow: hidden;
+    position: relative;
+    padding: 8px 0;
+}
+
+
+/* TRACK */
+
+.partners-marquee-track {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+    will-change: transform;
+}
+
+
+/* GROUP */
+
+.partners-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    width: max-content;
+    gap: 16px;
+    padding-right: 16px;
+}
+
+
+/* PARTNER CARD */
+
+.partner-logo-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 265px;
+    min-width: 265px;
+    min-height: 82px;
+
+    padding: 15px 18px;
+    flex-shrink: 0;
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: linear-gradient(
+        130deg,
+        #ffffff 0%,
+        #f1f6ff 55%,
+        #f8f5ff 100%
+    );
+
+    border: 1px solid rgba(148, 163, 184, 0.23);
+
+    box-shadow:
+        0 4px 18px rgba(15, 23, 42, 0.035),
+        inset 0 1px 0 rgba(255,255,255,0.95);
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+/* SILICON REFLECTION */
+
+.partner-logo-card::before {
+    content: "";
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    right: -65px;
+    top: -70px;
+
+    border-radius: 50%;
+
+    background: radial-gradient(
+        circle,
+        rgba(147,197,253,0.22),
+        rgba(196,181,253,0.08) 50%,
+        transparent 72%
+    );
+
+    pointer-events: none;
+}
+
+
+/* HOVER */
+
+.partner-logo-card:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(96, 165, 250, 0.4);
+
+    box-shadow:
+        0 12px 28px rgba(30, 64, 175, 0.08),
+        0 0 15px rgba(167, 139, 250, 0.08);
+}
+
+
+/* ICON */
+
+.partner-logo-card > i {
+    position: relative;
+    z-index: 1;
+
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #e5efff,
+        #eeeaff
+    );
+
+    color: #4669a5;
+    font-size: 20px;
+
+    flex-shrink: 0;
+}
+
+
+/* TEXT */
+
+.partner-info {
+    position: relative;
+    z-index: 1;
+    min-width: 0;
+}
+
+.partner-name {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #263750;
+}
+
+.partner-type {
+    font-size: 10px;
+    color: #8491a5;
+    margin-top: 3px;
+    letter-spacing: 0.3px;
+}
+
+
+/* ==========================================================
+   INFINITE SCROLLING
+=========================================================== */
+
+/*
+   Each track contains two identical groups.
+   Each group has the same width.
+   Translate by exactly one group width.
+*/
+
+/* TOP: LEFT */
+
+.partners-track-left {
+    animation: partnersLeft 35s linear infinite;
+}
+
+/* BOTTOM: RIGHT */
+
+.partners-track-right {
+    animation: partnersRight 40s linear infinite;
+}
+
+@keyframes partnersLeft {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes partnersRight {
+    from {
+        transform: translateX(-50%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+
+/* INDEPENDENT PAUSE */
+
+.partners-track-left:hover,
+.partners-track-right:hover {
+    animation-play-state: paused;
+}
+
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+=========================================================== */
+
+@media (max-width: 767px) {
+
+    .partners-section {
+        padding: 45px 0 55px;
+    }
+
+    .partners-marquee-viewport {
+        gap: 13px;
+    }
+
+    .partners-group {
+        gap: 12px;
+        padding-right: 12px;
+    }
+
+    .partner-logo-card {
+        width: 235px;
+        min-width: 235px;
+        min-height: 75px;
+        padding: 12px 15px;
+    }
+
+    .partner-logo-card > i {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+    }
+
+    .partner-name {
+        font-size: 12px;
+    }
+
+    .partners-track-left {
+        animation-duration: 28s;
+    }
+
+    .partners-track-right {
+        animation-duration: 34s;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .partners-marquee-track {
+        animation: none;
+        transform: none;
+    }
+
+    .partner-logo-card {
+        transition: none;
+    }
+
+}
+
+</style>
+
+
+      <!-- ===========================================================
+           NEWS AND MEDIA SECTION
+      ============================================================ -->
+   
+<section id="news" class="news-section">
+  <div class="container">
+
+    <!-- SECTION HEADER -->
+    <div class="news-header">
+      <div class="news-heading-content">
+        <span class="section-eyebrow">
+          <span class="eyebrow-line"></span>
+          THE UCSI JOURNAL
+        </span>
+
+        <h2 class="section-heading">
+          Stories That <span>Move Communities.</span>
+        </h2>
+
+        <p>
+          Discover the people, projects and community initiatives
+          creating meaningful change across our communities.
+        </p>
+      </div>
+
+      <a href="#all-news" class="news-view-all">
+        Explore All Stories
+        <i class="bi bi-arrow-up-right"></i>
+      </a>
+    </div>
+
+    <!-- FEATURED STORY -->
+    <article class="news-featured">
+
+      <div class="news-featured-image">
+        <img
+          src="news.jpg"
+          alt="UCSI field assessment visit"
+          referrerpolicy="no-referrer"
+        />
+
+        <span class="featured-image-label">
+          FEATURED STORY
+        </span>
+      </div>
+
+      <div class="news-featured-content">
+        <div class="news-meta">
+          <span class="news-category">ORGANIZATIONAL VISIT</span>
+          <span class="news-meta-dot"></span>
+          <time datetime="2026-11-18">NOVEMBER 18, 2026</time>
+        </div>
+
+        <h3>
+          Field Needs Assessment Connects Market Women and Youth Leaders to New Skill Cohorts
+        </h3>
+
+        <p>
+          UCSI social investigation officers visited neighborhood
+          markets to document livelihood priorities alongside local
+          traders and artisans, creating opportunities for more
+          inclusive skills development.
+        </p>
+
+        <button
+          type="button"
+          class="news-read-link"
+          data-open-news="market-visit"
+        >
+          Read Full Story
+          <span class="news-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </span>
+        </button>
+
+        <div class="featured-index">
+          <span>01</span>
+          <span class="featured-index-line"></span>
+          <span>FEATURED UPDATE</span>
+        </div>
+      </div>
+
+    </article>
+
+    <!-- RECENT STORIES -->
+    <div class="news-list-header">
+      <div>
+        <span class="news-list-eyebrow">MORE FROM UCSI</span>
+        <h3>Recent Stories & Updates</h3>
+      </div>
+
+      <span class="news-count">02 — 04</span>
+    </div>
+
+    <div class="news-grid">
+
+      <!-- STORY 1 -->
+      <article class="news-item">
+
+        <div class="news-item-image">
+          <img
+            src="src/assets/images/20260423_154220.jpg"
+            alt="Humanitarian support"
+            referrerpolicy="no-referrer"
+          />
+
+          <span class="news-image-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </span>
+        </div>
+
+        <div class="news-item-content">
+          <div class="news-meta">
+            <span class="news-category">HUMANITARIAN</span>
+            <time datetime="2026-11-04">NOVEMBER 04, 2026</time>
+          </div>
+
+          <h4>
+            Community Support Hub Distributes Essential Household & School Kits
+          </h4>
+
+          <p>
+            Local volunteers coordinated dignified family distributions
+            combining household staples with school kits.
+          </p>
+
+          <button
+            type="button"
+            class="news-read-link"
+            data-open-news="humanitarian-hub"
+          >
+            Read Story <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+
+      </article>
+
+      <!-- STORY 2 -->
+      <article class="news-item">
+
+        <div class="news-item-image">
+          <img
+            src="src/assets/images/1777459157436.PNG"
+            alt="Community tree planting"
+            referrerpolicy="no-referrer"
+          />
+
+          <span class="news-image-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </span>
+        </div>
+
+        <div class="news-item-content">
+          <div class="news-meta">
+            <span class="news-category">ENVIRONMENT</span>
+            <time datetime="2026-10-21">OCTOBER 21, 2026</time>
+          </div>
+
+          <h4>
+            Neighborhood Tree Planting & Preventive Health Dialogue Held with Youth
+          </h4>
+
+          <p>
+            Community health workers paired neighborhood shade-tree
+            planting with clean water hygiene briefings.
+          </p>
+
+          <button
+            type="button"
+            class="news-read-link"
+            data-open-news="green-health"
+          >
+            Read Story <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+
+      </article>
+
+      <!-- STORY 3 -->
+      <article class="news-item">
+
+        <div class="news-item-image">
+          <img
+            src="civic.jpg"
+            alt="Youth leadership seminar"
+            referrerpolicy="no-referrer"
+          />
+
+          <span class="news-image-arrow">
+            <i class="bi bi-arrow-up-right"></i>
+          </span>
+        </div>
+
+        <div class="news-item-content">
+          <div class="news-meta">
+            <span class="news-category">PROGRAM ACTIVITY</span>
+            <time datetime="2026-10-09">OCTOBER 09, 2026</time>
+          </div>
+
+          <h4>
+            Civic Leadership & Entrepreneurship Seminar Concludes in Lagos
+          </h4>
+
+          <p>
+            Emerging community advocates completed four weeks of
+            workshops on civic participation and enterprise.
+          </p>
+
+          <button
+            type="button"
+            class="news-read-link"
+            data-open-news="youth-seminar"
+          >
+            Read Story <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+    </main>
+
+    <!-- ===========================================================
+         FOOTER & CONTACT SECTION
+    ============================================================ -->
+    <footer id="contact" class="ucsi-footer">
+      <div class="footer-contact-band">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <span class="section-eyebrow text-info">Get in Touch</span>
+              <h2 class="section-heading text-white">Connect With UCSI.</h2>
+              <p class="mb-4 text-light opacity-75">
+                Have questions about our skill acquisition hubs, community health initiatives, or
+                volunteer membership? Send us an inquiry.
+              </p>
+
+              <ul class="footer-info-list mb-4">
+                <li>
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                  <div>
+                    <div class="small text-uppercase fw-semibold text-info">Email (Placeholder)</div>
+                    <span>contact@ucsi-demo.org.example</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-telephone" aria-hidden="true"></i>
+                  <div>
+                    <div class="small text-uppercase fw-semibold text-info">Phone (Placeholder)</div>
+                    <span>+234 (0) 800 000 0000 [Sample]</span>
+                  </div>
+                </li>
+                <li>
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                  <div>
+                    <div class="small text-uppercase fw-semibold text-info">Office Address (Placeholder)</div>
+                    <span>Plot 14, Community Development Way, Abuja, Nigeria</span>
+                  </div>
+                </li>
+              </ul>
+
+              <div>
+                <div class="small text-uppercase fw-semibold mb-2 text-info">Social Media Links</div>
+                <div class="d-flex gap-2">
+                  <button type="button" class="footer-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></button>
+                  <button type="button" class="footer-social-btn" aria-label="Twitter"><i class="bi bi-twitter-x"></i></button>
+                  <button type="button" class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></button>
+                  <button type="button" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="footer-contact-form-panel">
+                <h3 class="h4 font-heading mb-1">Send Us a Message</h3>
+                <p class="small text-muted mb-4">Frontend demonstration form with local validation.</p>
+
+                <div id="contact-form-feedback" class="alert d-none mb-3" role="alert" aria-live="polite"></div>
+
+                <form id="ucsi-contact-form" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="contact-full-name" class="form-label small fw-bold">Full Name *</label>
+                      <input type="text" class="form-control" id="contact-full-name" placeholder="e.g. Chinedu Okafor" required />
+                      <div class="invalid-feedback-ucsi">Please enter your full name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="contact-email" class="form-label small fw-bold">Email Address *</label>
+                      <input type="email" class="form-control" id="contact-email" placeholder="e.g. name@example.org" required />
+                      <div class="invalid-feedback-ucsi">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="contact-subject" class="form-label small fw-bold">Subject *</label>
+                      <input type="text" class="form-control" id="contact-subject" placeholder="Partnership or volunteering" required />
+                      <div class="invalid-feedback-ucsi">Please enter a subject.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="contact-message" class="form-label small fw-bold">Message *</label>
+                      <textarea class="form-control" id="contact-message" rows="4" placeholder="Write your message here..." required></textarea>
+                      <div class="invalid-feedback-ucsi">Please enter a message (at least 10 characters).</div>
+                    </div>
+                    <div class="col-12 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                      <span class="small text-muted">Required fields marked with *</span>
+                      <button type="submit" id="contact-submit-btn" class="btn btn-primary">Send Message</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-main-band">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <div class="d-flex align-items-center gap-2 mb-3">
+                <img
+                  src="logo.jpeg"
+                  style="width: 40px; height: 40px; object-fit: contain; background: white; border-radius: 50%; padding: 2px;"
+                  alt="Logo"
+                />
+                <div>
+                  <div class="font-heading fw-bold text-white">UNITED</div>
+                  <div class="small text-light opacity-75">Community Support Initiative</div>
+                </div>
+              </div>
+              <p class="small text-light opacity-75 mb-0" style="max-width: 38ch;">
+                Building stronger communities together across Nigeria through practical skills, health and environmental stewardship, and inclusive humanitarian support.
+              </p>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-2">
+              <div class="footer-col-title">Quick Links</div>
+              <ul class="footer-links-list">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#projects">Projects &amp; Impact</a></li>
+                <li><a href="#programmes">programmes</a></li>
+                <li><a href="#news">News &amp; Updates</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="footer-col-title">Programs</div>
+              <ul class="footer-links-list">
+                <li><button type="button" data-project-jump="all">Skill Acquisition</button></li>
+                <li><button type="button" data-project-jump="ongoing">Health &amp; Climate</button></li>
+                <li><button type="button" data-project-jump="all">Humanitarian Support</button></li>
+              </ul>
+            </div>
+
+            <div class="col-md-4 col-lg-3">
+              <div class="footer-col-title">Newsletter</div>
+              <p class="small text-light opacity-75 mb-3">Subscribe for prototype updates.</p>
+              <form id="ucsi-newsletter-form" novalidate>
+                <div class="input-group mb-2">
+                  <input type="email" id="newsletter-email" class="form-control" placeholder="Your email" required />
+                  <button type="submit" id="newsletter-submit-btn" class="btn btn-primary">Subscribe</button>
+                </div>
+                <div id="newsletter-feedback" class="small" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-band">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+          <div>&copy; 2026 United Community Support Initiative (UCSI). Prototype Demonstration.</div>
+          <div class="d-flex gap-3">
+            <button type="button" class="footer-legal-btn" data-open-legal="privacy">Privacy Policy</button>
+            <button type="button" class="footer-legal-btn" data-open-legal="terms">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===========================================================
+         MODALS
+    ============================================================ -->
+    <div class="modal fade" id="memberModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-bottom">
+            <h2 class="modal-title h5 font-heading">Join as a Member (Prototype)</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p class="small text-secondary mb-3">Submit your interest to volunteer or collaborate with UCSI.</p>
+            <div id="member-feedback" class="alert d-none" role="alert"></div>
+            <form id="member-form" novalidate>
+              <div class="mb-3">
+                <label for="member-name" class="form-label small fw-bold">Full Name *</label>
+                <input type="text" class="form-control" id="member-name" required />
+              </div>
+              <div class="mb-3">
+                <label for="member-email" class="form-label small fw-bold">Email Address *</label>
+                <input type="email" class="form-control" id="member-email" required />
+              </div>
+              <div class="mb-3">
+                <label for="member-pillar" class="form-label small fw-bold">Area of Interest</label>
+                <select class="form-select" id="member-pillar">
+                  <option value="Skill Acquisition">Skill Acquisition &amp; Mentorship</option>
+                  <option value="Health & Climate">Health, Environment &amp; Climate</option>
+                  <option value="Humanitarian">Humanitarian Support &amp; Social Justice</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Submit Application</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="donateModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-bottom">
+            <h2 class="modal-title h5 font-heading">Support UCSI Initiatives</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p class="small text-secondary mb-3">Demonstration pledge form (no real payment is processed).</p>
+            <div id="donate-feedback" class="alert d-none" role="alert"></div>
+            <form id="donate-form" novalidate>
+              <div class="mb-3">
+                <label class="form-label small fw-bold d-block">Sample Amount (NGN)</label>
+                <div class="d-flex gap-2 flex-wrap">
+                  <button type="button" class="btn btn-sm btn-outline-secondary donate-preset-btn" data-amount="5000">&#8358;5,000</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary donate-preset-btn" data-amount="15000">&#8358;15,000</button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary donate-preset-btn" data-amount="50000">&#8358;50,000</button>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="donate-amount" class="form-label small fw-bold">Custom Amount (NGN) *</label>
+                <input type="number" min="500" class="form-control" id="donate-amount" value="15000" required />
+              </div>
+              <div class="mb-3">
+                <label for="donate-email" class="form-label small fw-bold">Supporter Email *</label>
+                <input type="email" class="form-control" id="donate-email" placeholder="supporter@example.org" required />
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Confirm Demonstration Pledge</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Detail Modal -->
+    <div class="modal fade" id="detailModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header border-bottom">
+            <div>
+              <div id="detailModalKicker" class="small fw-bold text-uppercase text-primary"></div>
+              <h2 class="modal-title h4 font-heading mb-0" id="detailModalLabel"></h2>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" id="detailModalBody"></div>
+          <div class="modal-footer border-top">
+            <span class="small text-muted me-auto">Prototype content</span>
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- All Publications Modal -->
+    <div class="modal fade" id="allPublicationsModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header border-bottom">
+            <h2 class="modal-title h4 font-heading">Publications Catalogue</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="list-group list-group-flush">
+              <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center">
+                <div><div class="small text-muted">2026 Report</div><div class="fw-semibold">Annual Community Impact Review</div></div>
+                <button type="button" class="btn btn-sm btn-outline-primary" data-bs-dismiss="modal" data-open-publication="annual-review">View</button>
+              </div>
+              <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center">
+                <div><div class="small text-muted">Program Report</div><div class="fw-semibold">Vocational Skills Cohort Baseline</div></div>
+                <button type="button" class="btn btn-sm btn-outline-primary" data-bs-dismiss="modal" data-open-publication="skills-baseline">View</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- All News Modal -->
+    <div class="modal fade" id="allNewsModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header border-bottom">
+            <h2 class="modal-title h4 font-heading">Newsroom Updates</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="list-group list-group-flush">
+              <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center">
+                <div><div class="small text-muted">November 18, 2026</div><div class="fw-semibold">Field Needs Assessment Connects Market Women</div></div>
+                <button type="button" class="btn btn-sm btn-outline-primary" data-bs-dismiss="modal" data-open-news="market-visit">Read</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Vanilla JS Logic -->
+    <script>
+      (function () {
+        "use strict";
+
+        // Preloader
+        const preloader = document.getElementById("ucsi-preloader");
+        const progressBar = document.getElementById("preloader-progress-bar");
+        let preloaderDone = false;
+
+        function dismissPreloader() {
+          if (preloaderDone || !preloader) return;
+          preloaderDone = true;
+          if (progressBar) progressBar.style.width = "100%";
+          setTimeout(function () {
+            preloader.classList.add("is-hidden");
+            document.body.classList.remove("preloader-active");
+          }, 200);
+        }
+
+        if (new URLSearchParams(window.location.search).get("autostart") === "1") {
+          dismissPreloader();
+        } else {
+          window.addEventListener("load", function () {
+            setTimeout(dismissPreloader, 300);
+          });
+          setTimeout(dismissPreloader, 1800);
+        }
+
+        // Mobile drawer close
+        document.querySelectorAll("[data-mobile-nav-close]").forEach(function (el) {
+          el.addEventListener("click", function () {
+            const drawer = document.getElementById("mobileNavDrawer");
+            if (drawer && window.bootstrap) {
+              window.bootstrap.Offcanvas.getInstance(drawer)?.hide();
+            }
+          });
+        });
+
+        // Mobile accordions
+        document.querySelectorAll("[data-mobile-accordion]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const target = document.getElementById(btn.getAttribute("data-mobile-accordion"));
+            if (target) target.classList.toggle("is-open");
+          });
+        });
+
+        // Hero Slider (Advanced 3D Cinematic Transitions)
+        const HERO_SLIDES = [
+          {
+            headline: "Empowering People Through Skills and Opportunities.",
+            desc: "We believe that practical skills and meaningful opportunities can transform lives. Through skill acquisition and capacity-building initiatives, we support individuals in developing the knowledge and abilities needed to build sustainable livelihoods.",
+            image: "src/assets/images/1778261255250.PNG",
+            filter: "all"
+          },
+          {
+            headline: "Building Healthier Communities and a Greener Future.",
+            desc: "We promote community well-being through health awareness, environmental responsibility and climate-conscious initiatives that encourage healthier living and sustainable communities.",
+            image: "src/assets/images/1777459157436.PNG",
+            filter: "ongoing"
+          },
+          {
+            headline: "Advancing Humanitarian Support and Social Justice.",
+            desc: "We are committed to supporting vulnerable communities, promoting equal opportunities and advancing social justice through inclusive humanitarian action and community engagement.",
+            image: "src/assets/images/20260423_154220.jpg",
+            filter: "all"
+          }
+        ];
+
+        // Preload hero images
+        HERO_SLIDES.forEach(s => {
+          const img = new Image();
+          img.src = s.image;
+        });
+
+        let currentHero = 0;
+        let isTransitioning = false;
+        let heroTimer = null;
+
+        const heroEl = document.getElementById("hero");
+        const heroBgMedia = document.getElementById("hero-bg-media");
+        const heroBgImg = document.getElementById("hero-bg-img");
+        const heroContentWrap = document.getElementById("hero-content-wrap");
+        const heroEyebrow = document.getElementById("hero-eyebrow");
+        const heroHeadline = document.getElementById("hero-headline");
+        const heroDesc = document.getElementById("hero-desc");
+        const heroDots = Array.from(document.querySelectorAll("[data-hero-goto]"));
+        const heroPrevBtn = document.getElementById("hero-prev-btn");
+        const heroNextBtn = document.getElementById("hero-next-btn");
+
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function setHeroSlide(idx, direction = 1) {
+          if (isTransitioning) return;
+          isTransitioning = true;
+
+          const nextIndex = (idx + HERO_SLIDES.length) % HERO_SLIDES.length;
+          if (nextIndex === currentHero) {
+            isTransitioning = false;
+            return;
+          }
+
+          if (prefersReducedMotion) {
+            currentHero = nextIndex;
+            const slide = HERO_SLIDES[currentHero];
+            if (heroBgImg) heroBgImg.src = slide.image;
+            if (heroEyebrow) heroEyebrow.textContent = slide.eyebrow;
+            if (heroHeadline) heroHeadline.textContent = slide.headline;
+            if (heroDesc) heroDesc.textContent = slide.desc;
+            heroDots.forEach((dot, i) => dot.classList.toggle("is-active", i === currentHero));
+            isTransitioning = false;
+            return;
+          }
+
+          // Trigger 3D exit animation
+          if (heroContentWrap) heroContentWrap.classList.add("is-exiting");
+          if (heroBgMedia) heroBgMedia.classList.add("is-3d-animating");
+
+          setTimeout(() => {
+            currentHero = nextIndex;
+            const slide = HERO_SLIDES[currentHero];
+            if (heroBgImg) heroBgImg.src = slide.image;
+            if (heroEyebrow) heroEyebrow.textContent = slide.eyebrow;
+            if (heroHeadline) heroHeadline.textContent = slide.headline;
+            if (heroDesc) heroDesc.textContent = slide.desc;
+
+            heroDots.forEach((dot, i) => dot.classList.toggle("is-active", i === currentHero));
+
+            if (heroContentWrap) {
+              heroContentWrap.classList.remove("is-exiting");
+              heroContentWrap.classList.add("is-entering");
+            }
+
+            setTimeout(() => {
+              if (heroContentWrap) heroContentWrap.classList.remove("is-entering");
+              if (heroBgMedia) heroBgMedia.classList.remove("is-3d-animating");
+              isTransitioning = false;
+            }, 1000);
+          }, 600);
+        }
+
+        function startHeroTimer() {
+          stopHeroTimer();
+          heroTimer = setInterval(() => {
+            setHeroSlide(currentHero + 1, 1);
+          }, 10000);
+        }
+
+        function stopHeroTimer() {
+          if (heroTimer) {
+            clearInterval(heroTimer);
+            heroTimer = null;
+          }
+        }
+
+        if (heroEl) {
+          heroEl.addEventListener("mouseenter", stopHeroTimer);
+          heroEl.addEventListener("mouseleave", startHeroTimer);
+        }
+
+        heroDots.forEach(dot => {
+          dot.addEventListener("click", () => {
+            const target = Number(dot.getAttribute("data-hero-goto"));
+            setHeroSlide(target);
+            startHeroTimer();
+          });
+        });
+
+        if (heroPrevBtn) {
+          heroPrevBtn.addEventListener("click", () => {
+            setHeroSlide(currentHero - 1, -1);
+            startHeroTimer();
+          });
+        }
+
+        if (heroNextBtn) {
+          heroNextBtn.addEventListener("click", () => {
+            setHeroSlide(currentHero + 1, 1);
+            startHeroTimer();
+          });
+        }
+
+        // Touch swipe support for hero
+        let touchStartX = 0;
+        let touchEndX = 0;
+        if (heroEl) {
+          heroEl.addEventListener("touchstart", e => {
+            touchStartX = e.changedTouches[0].screenX;
+          }, { passive: true });
+
+          heroEl.addEventListener("touchend", e => {
+            touchEndX = e.changedTouches[0].screenX;
+            const diff = touchEndX - touchStartX;
+            if (Math.abs(diff) > 50) {
+              if (diff > 0) {
+                setHeroSlide(currentHero - 1, -1);
+              } else {
+                setHeroSlide(currentHero + 1, 1);
+              }
+              startHeroTimer();
+            }
+          }, { passive: true });
+        }
+
+        startHeroTimer();
+
+        // About Governance Tabs
+        const govBtns = Array.from(document.querySelectorAll("[data-gov-tab]"));
+        const govPanels = {
+          history: document.getElementById("gov-panel-history"),
+          team: document.getElementById("gov-panel-team"),
+          governors: document.getElementById("gov-panel-governors"),
+          members: document.getElementById("gov-panel-members")
+        };
+
+        function activateGov(key) {
+          govBtns.forEach(function (b) {
+            b.classList.toggle("is-active", b.getAttribute("data-gov-tab") === key);
+          });
+          Object.keys(govPanels).forEach(function (k) {
+            govPanels[k].classList.toggle("is-active", k === key);
+          });
+        }
+
+        govBtns.forEach(function (b) {
+          b.addEventListener("click", function () {
+            activateGov(b.getAttribute("data-gov-tab"));
+          });
+        });
+
+        document.querySelectorAll("[data-gov-target]").forEach(function (el) {
+          el.addEventListener("click", function () {
+            activateGov(el.getAttribute("data-gov-target"));
+          });
+        });
+
+        // Projects Filter
+        const PROJECTS_DATA = [
+          {
+            id: "vocational-skills",
+            title: "Community Vocational Skills Development Programme",
+            pillar: "Skill Acquisition",
+            status: "ongoing",
+            location: "Abuja, FCT",
+            image: "src/assets/images/1778261255250.PNG",
+            summary: "Hands-on vocational training in garment tailoring, digital productivity, and small enterprise bookkeeping for young men and women.",
+            details: "Participants complete a 12-week curriculum led by master artisans and digital instructors."
+          },
+          {
+            id: "health-awareness",
+            title: "Community Health Awareness Initiative",
+            pillar: "Health & Climate",
+            status: "ongoing",
+            location: "Nasarawa & Niger",
+            image: "src/assets/images/1777459157436.PNG",
+            summary: "Neighborhood health literacy sessions focusing on preventive hygiene, maternal wellness referrals, and safe water storage.",
+            details: "Delivered alongside primary health volunteers in neighborhood open spaces."
+          },
+          {
+            id: "tree-planting",
+            title: "Environmental Protection and Tree Planting Project",
+            pillar: "Health & Climate",
+            status: "completed",
+            location: "Kaduna & Kano",
+            image: "src/assets/images/ucsi_news_field_visit_nigeria_1796824783007.jpg",
+            summary: "Community-stewarded urban shade tree planting and neighborhood waste-reduction pledges.",
+            details: "Planted resilient native saplings and established volunteer watering rotations."
+          },
+          {
+            id: "youth-empowerment",
+            title: "Youth Empowerment and Capacity Building",
+            pillar: "Skill Acquisition",
+            status: "ongoing",
+            location: "Lagos & Ogun",
+            image: "src/assets/images/ucsi_project_youth_nigeria_1796824782473.jpg",
+            summary: "Interactive leadership workshops equipping Nigerian youth with civic literacy and teamwork skills.",
+            details: "Weekly seminars building communication confidence and peer support."
+          },
+          {
+            id: "humanitarian-support",
+            title: "Humanitarian Community Support Programme",
+            pillar: "Humanitarian & Social Justice",
+            status: "ongoing",
+            location: "Benue & Plateau",
+            image: "src/assets/images/20260423_154220.jpg",
+            summary: "Direct seasonal food relief, caregiver support, and school supply packs delivered with dignity.",
+            details: "Prioritizing elderly residents, widows, and school-aged children."
+          },
+          {
+            id: "social-justice-advocacy",
+            title: "Social Justice and Community Advocacy Initiative",
+            pillar: "Humanitarian & Social Justice",
+            status: "completed",
+            location: "Oyo & Enugu",
+            image: "src/assets/images/1777424699881.PNG",
+            summary: "Inclusive town-hall dialogues strengthening fair access to civic participation and education.",
+            details: "Uniting elders, women's associations, and youth representatives."
+          }
+        ];
+
+        const projectsGrid = document.getElementById("projects-grid");
+        const projectsCountLabel = document.getElementById("projects-count-label");
+        const projectFilterBtns = Array.from(document.querySelectorAll("[data-project-filter]"));
+
+        function renderProjects(filter) {
+          const filtered = filter === "all" ? PROJECTS_DATA : PROJECTS_DATA.filter(p => p.status === filter);
+          projectFilterBtns.forEach(b => {
+            b.classList.toggle("is-active", b.getAttribute("data-project-filter") === filter);
+          });
+          if (projectsCountLabel) projectsCountLabel.textContent = "Showing " + filtered.length + " of " + PROJECTS_DATA.length + " projects";
+          if (!projectsGrid) return;
+
+          projectsGrid.innerHTML = filtered.map(p => `
+            <div class="col-md-6 col-lg-4">
+              <article class="project-card">
+                <div class="project-card-media">
+                  <img src="${p.image}" alt="${p.title}" referrerpolicy="no-referrer" />
+                </div>
+                <div class="project-card-body">
+                  <div class="meta-line">
+                    <span>${p.pillar}</span>
+                    <span>·</span>
+                    <span class="${p.status === 'ongoing' ? 'text-success' : 'text-primary'}">${p.status === 'ongoing' ? 'Ongoing' : 'Completed'}</span>
+                    <span>·</span>
+                    <span>${p.location}</span>
+                  </div>
+                  <h3 class="project-card-title">${p.title}</h3>
+                  <p class="project-card-desc">${p.summary}</p>
+                  <button type="button" class="editorial-link-btn" data-open-project="${p.id}">
+                    View Details <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          `).join("");
+        }
+
+        projectFilterBtns.forEach(b => {
+          b.addEventListener("click", () => renderProjects(b.getAttribute("data-project-filter")));
+        });
+
+        document.querySelectorAll("[data-project-jump]").forEach(el => {
+          el.addEventListener("click", e => {
+            renderProjects(el.getAttribute("data-project-jump") || "all");
+            document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+          });
+        });
+
+        renderProjects("all");
+
+        // Detail Modal Handler
+        const PUBLICATIONS_DATA = {
+          "annual-review": { kicker: "Organizational Report", title: "Annual Community Impact Review", body: "<p>Overview of governance milestones, community partnerships, and pilot field learnings across Nigeria.</p>" },
+          "skills-baseline": { kicker: "Program Report", title: "Vocational Skills Cohort Baseline", body: "<p>Documentation of tailoring, digital literacy, and apprenticeship outcomes among participating youth.</p>" },
+          "climate-brief": { kicker: "Research Brief", title: "Urban Sanitation & Climate Resilience", body: "<p>Field findings on neighborhood tree cover, drainage awareness, and community health outreach.</p>" },
+          "quarterly-dispatch": { kicker: "Newsletter", title: "Community Voices Quarterly Dispatch", body: "<p>Stories from volunteers, local market associations, and humanitarian coordinators.</p>" }
+        };
+
+        const NEWS_DATA = {
+          "market-visit": { kicker: "Organizational Visit", title: "Field Needs Assessment Connects Market Women", body: "<p>UCSI social investigation officers visited neighborhood markets to document livelihood priorities.</p>" },
+          "humanitarian-hub": { kicker: "Humanitarian Event", title: "Community Support Hub Distributes Essential Kits", body: "<p>Local volunteers coordinated dignified family distributions combining household staples.</p>" },
+          "green-health": { kicker: "Environment", title: "Neighborhood Tree Planting & Health Dialogue", body: "<p>Community health workers paired shade-tree planting with clean water briefings.</p>" },
+          "youth-seminar": { kicker: "Program Activity", title: "Civic Leadership Seminar Concludes in Lagos", body: "<p>Emerging advocates completed workshops on civic participation and local enterprise.</p>" }
+        };
+
+        const detailModal = document.getElementById("detailModal");
+        const detailKicker = document.getElementById("detailModalKicker");
+        const detailLabel = document.getElementById("detailModalLabel");
+        const detailBody = document.getElementById("detailModalBody");
+
+        document.addEventListener("click", e => {
+          const pBtn = e.target.closest("[data-open-project]");
+          if (pBtn) {
+            const p = PROJECTS_DATA.find(x => x.id === pBtn.getAttribute("data-open-project"));
+            if (p && detailModal && window.bootstrap) {
+              detailKicker.textContent = p.pillar + " · " + p.location;
+              detailLabel.textContent = p.title;
+              detailBody.innerHTML = `<img src="${p.image}" class="img-fluid rounded mb-3" alt="${p.title}" /><p class="fw-semibold">${p.summary}</p><p class="text-secondary">${p.details}</p>`;
+              window.bootstrap.Modal.getOrCreateInstance(detailModal).show();
+            }
+            return;
+          }
+
+          const pubBtn = e.target.closest("[data-open-publication]");
+          if (pubBtn) {
+            const pub = PUBLICATIONS_DATA[pubBtn.getAttribute("data-open-publication")];
+            if (pub && detailModal && window.bootstrap) {
+              detailKicker.textContent = pub.kicker;
+              detailLabel.textContent = pub.title;
+              detailBody.innerHTML = pub.body;
+              window.bootstrap.Modal.getOrCreateInstance(detailModal).show();
+            }
+            return;
+          }
+
+          const newsBtn = e.target.closest("[data-open-news]");
+          if (newsBtn) {
+            const news = NEWS_DATA[newsBtn.getAttribute("data-open-news")];
+            if (news && detailModal && window.bootstrap) {
+              detailKicker.textContent = news.kicker;
+              detailLabel.textContent = news.title;
+              detailBody.innerHTML = news.body;
+              window.bootstrap.Modal.getOrCreateInstance(detailModal).show();
+            }
+            return;
+          }
+
+          const legalBtn = e.target.closest("[data-open-legal]");
+          if (legalBtn && detailModal && window.bootstrap) {
+            const type = legalBtn.getAttribute("data-open-legal");
+            detailKicker.textContent = "Legal Notice";
+            detailLabel.textContent = type === 'privacy' ? 'Privacy Policy' : 'Terms and Conditions';
+            detailBody.innerHTML = `<p>This homepage is a frontend prototype for United Community Support Initiative (UCSI). No personal data is transmitted or stored.</p>`;
+            window.bootstrap.Modal.getOrCreateInstance(detailModal).show();
+          }
+        });
+
+        // Contact form validation
+        const contactForm = document.getElementById("ucsi-contact-form");
+        const contactFeedback = document.getElementById("contact-form-feedback");
+        if (contactForm) {
+          contactForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("contact-full-name").value.trim();
+            const email = document.getElementById("contact-email").value.trim();
+            const subj = document.getElementById("contact-subject").value.trim();
+            const msg = document.getElementById("contact-message").value.trim();
+
+            if (name.length < 2 || !email.includes("@") || subj.length < 3 || msg.length < 10) {
+              contactFeedback.className = "alert alert-danger mb-3";
+              contactFeedback.textContent = "Please fill in all required fields properly.";
+              return;
+            }
+
+            contactFeedback.className = "alert alert-success mb-3";
+            contactFeedback.textContent = "Thank you, " + name + ". Your message passed local validation (prototype demonstration).";
+            contactForm.reset();
+          });
+        }
+
+        // Newsletter
+        const newsletterForm = document.getElementById("ucsi-newsletter-form");
+        if (newsletterForm) {
+          newsletterForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const email = document.getElementById("newsletter-email").value.trim();
+            const fb = document.getElementById("newsletter-feedback");
+            if (!email.includes("@")) {
+              fb.style.color = "#FCA5A5";
+              fb.textContent = "Please enter a valid email address.";
+              return;
+            }
+            fb.style.color = "#93C5FD";
+            fb.textContent = "Subscribed successfully (prototype demo).";
+            newsletterForm.reset();
+          });
+        }
+      })();
+    </script>
+    <script>
+      
+document.addEventListener("DOMContentLoaded", function () {
+  const gallery = document.querySelector("#gallery-strip");
+  const next = document.querySelector("#galleryNext");
+  const prev = document.querySelector("#galleryPrev");
+
+  if (!gallery || !next || !prev) return;
+
+  next.addEventListener("click", function () {
+    gallery.scrollBy({
+      left: gallery.clientWidth * 0.75,
+      behavior: "smooth"
+    });
+  });
+
+  prev.addEventListener("click", function () {
+    gallery.scrollBy({
+      left: -gallery.clientWidth * 0.75,
+      behavior: "smooth"
+    });
+  });
+});
+  
+    </script>
+    <script>
+      
+document.addEventListener("DOMContentLoaded", function () {
+
+  const carousel = document.getElementById("pubCarousel");
+
+  if (!carousel) return;
+
+  // EIGHT GALLERY IMAGES
+  const images = [
+    {
+      src: "src/assets/images/ga1.PNG",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga2.PNG",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga3.PNG",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga12.JPG",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga7.jpg",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga9.jpg",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga10.JPG",
+      title: ""
+    },
+    {
+      src: "src/assets/images/ga11.PNG",
+      title: ""
+    }
+  ];
+
+  const cards = Array.from(
+    carousel.querySelectorAll(".pub-carousel-card")
+  );
+
+  const prevButton = document.getElementById("galleryPrev");
+  const nextButton = document.getElementById("galleryNext");
+
+  const counter = document.getElementById("pubCarouselCounter");
+  const progress = document.getElementById("pubCarouselProgress");
+
+  const intervalTime = 3000;
+
+  let currentIndex = 0;
+  let autoplay = null;
+  let progressAnimation = null;
+  let paused = false;
+
+  // FORMAT NUMBERS
+  function formatNumber(number) {
+    return String(number).padStart(2, "0");
+  }
+
+  // UPDATE THE FIVE VISIBLE IMAGES
+  function updateCarousel(direction = 1) {
+
+    currentIndex =
+      (currentIndex + direction + images.length) % images.length;
+
+    cards.forEach((card, position) => {
+
+      const imageIndex =
+        (currentIndex + position) % images.length;
+
+      const item = images[imageIndex];
+
+      const image = card.querySelector(".pub-carousel-image");
+      const title = card.querySelector(".pub-carousel-overlay h3");
+      const number = card.querySelector(".pub-carousel-number");
+
+      // Restart animation
+      card.classList.remove("is-changing");
+      void card.offsetWidth;
+
+      // Update image
+      image.src = item.src;
+      image.alt = item.title;
+
+      // Update title
+      title.textContent = item.title;
+
+      // Update image number
+      number.textContent =
+        formatNumber(imageIndex + 1) +
+        " / " +
+        formatNumber(images.length);
+
+      // Keep lightbox index working
+      card.dataset.galleryIndex = imageIndex;
+
+      // Apply transition
+      card.classList.add("is-changing");
+    });
+
+    // Update counter
+    counter.textContent =
+      formatNumber(currentIndex + 1) +
+      " — " +
+      formatNumber(images.length);
+
+    restartProgress();
+  }
+
+  // PROGRESS BAR
+  function restartProgress() {
+
+    cancelAnimationFrame(progressAnimation);
+
+    progress.style.width = "0%";
+
+    if (paused || document.hidden) return;
+
+    const startTime = performance.now();
+
+    function animateProgress(now) {
+
+      if (paused || document.hidden) return;
+
+      const elapsed = now - startTime;
+
+      const percentage = Math.min(
+        (elapsed / intervalTime) * 100,
+        100
+      );
+
+      progress.style.width = percentage + "%";
+
+      if (percentage < 100) {
+        progressAnimation =
+          requestAnimationFrame(animateProgress);
+      }
+    }
+
+    progressAnimation =
+      requestAnimationFrame(animateProgress);
+  }
+
+  // STOP AUTOPLAY
+  function stopAutoplay() {
+
+    clearInterval(autoplay);
+
+    cancelAnimationFrame(progressAnimation);
+  }
+
+  // START AUTOPLAY
+  function startAutoplay() {
+
+    stopAutoplay();
+
+    if (paused || document.hidden) return;
+
+    restartProgress();
+
+    autoplay = setInterval(function () {
+
+      updateCarousel(1);
+
+    }, intervalTime);
+  }
+
+  // NEXT BUTTON
+  if (nextButton) {
+
+    nextButton.addEventListener("click", function () {
+
+      updateCarousel(1);
+
+      startAutoplay();
+
+    });
+  }
+
+  // PREVIOUS BUTTON
+  if (prevButton) {
+
+    prevButton.addEventListener("click", function () {
+
+      updateCarousel(-1);
+
+      startAutoplay();
+
+    });
+  }
+
+  // PAUSE WHEN MOUSE ENTERS
+  carousel.addEventListener("mouseenter", function () {
+
+    paused = true;
+
+    stopAutoplay();
+
+  });
+
+  // RESUME WHEN MOUSE LEAVES
+  carousel.addEventListener("mouseleave", function () {
+
+    paused = false;
+
+    startAutoplay();
+
+  });
+
+  // PAUSE WHEN BROWSER TAB IS HIDDEN
+  document.addEventListener("visibilitychange", function () {
+
+    if (document.hidden) {
+
+      stopAutoplay();
+
+    } else {
+
+      startAutoplay();
+
+    }
+  });
+
+  // INITIALIZE
+  startAutoplay();
+
+});
+  
+    </script>
+
+    <script>
+    
+/* ===========================================================
+   UCSI GOVERNANCE TABS
+=========================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+  const tabs = document.querySelectorAll("[data-gov-tab]");
+  const panels = document.querySelectorAll(".governance-panel");
+  const targetLinks = document.querySelectorAll("[data-gov-target]");
+
+  function activateGovernanceTab(tabName) {
+    const selectedTab = document.querySelector(
+      `[data-gov-tab="${tabName}"]`
+    );
+
+    const selectedPanel = document.getElementById(
+      `gov-panel-${tabName}`
+    );
+
+    if (!selectedTab || !selectedPanel) return;
+
+    tabs.forEach(tab => {
+      const isActive = tab.dataset.govTab === tabName;
+
+      tab.classList.toggle("is-active", isActive);
+      tab.setAttribute("aria-selected", String(isActive));
+      tab.setAttribute("tabindex", isActive ? "0" : "-1");
+    });
+
+    panels.forEach(panel => {
+      const isActive = panel.id === `gov-panel-${tabName}`;
+
+      panel.classList.toggle("is-active", isActive);
+      panel.hidden = !isActive;
+    });
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", function () {
+      activateGovernanceTab(this.dataset.govTab);
+    });
+
+    tab.addEventListener("keydown", function (event) {
+      let nextIndex = index;
+
+      if (event.key === "ArrowRight") {
+        nextIndex = (index + 1) % tabs.length;
+      } else if (event.key === "ArrowLeft") {
+        nextIndex = (index - 1 + tabs.length) % tabs.length;
+      } else if (event.key === "Home") {
+        nextIndex = 0;
+      } else if (event.key === "End") {
+        nextIndex = tabs.length - 1;
+      } else {
+        return;
+      }
+
+      event.preventDefault();
+
+      tabs[nextIndex].focus();
+      activateGovernanceTab(tabs[nextIndex].dataset.govTab);
+    });
+  });
+
+  targetLinks.forEach(link => {
+    link.addEventListener("click", function () {
+      const tabName = this.dataset.govTarget;
+      activateGovernanceTab(tabName);
+    });
+  });
+
+  // Set the initial tab
+  activateGovernanceTab("history");
+});
+  
+    </script>
+
+    <script>
+      
+/* ===========================================================
+   UCSI PROJECT FILTERING
+=========================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+  const projectGrid = document.getElementById("projects-grid");
+  const countLabel = document.getElementById("projects-count-label");
+  const emptyState = document.getElementById("projects-empty-state");
+
+  if (!projectGrid || !countLabel) return;
+
+  const filterButtons = document.querySelectorAll(
+    '.project-filter-btn[data-project-filter]'
+  );
+
+  const allFilterControls = document.querySelectorAll(
+    '[data-project-filter]'
+  );
+
+  let currentFilter = "all";
+
+  function getProjectItems() {
+    return Array.from(
+      projectGrid.querySelectorAll(".project-item")
+    );
+  }
+
+  function applyProjectFilter(filter) {
+    currentFilter = filter;
+
+    const projects = getProjectItems();
+    let visibleCount = 0;
+
+    projects.forEach(project => {
+      const status = (
+        project.dataset.projectStatus || ""
+      ).toLowerCase();
+
+      const shouldShow =
+        filter === "all" || status === filter;
+
+      project.classList.toggle(
+        "is-filter-hidden",
+        !shouldShow
+      );
+
+      if (shouldShow) {
+        visibleCount++;
+      }
+    });
+
+    // Update selected filter
+    filterButtons.forEach(button => {
+      const isActive =
+        button.dataset.projectFilter === filter;
+
+      button.classList.toggle("is-active", isActive);
+      button.setAttribute("aria-selected", String(isActive));
+      button.setAttribute("tabindex", isActive ? "0" : "-1");
+    });
+
+    // Update project count
+    countLabel.textContent =
+      `Showing ${visibleCount} of ${projects.length} projects`;
+
+    // Toggle empty state
+    if (emptyState) {
+      emptyState.hidden = visibleCount !== 0;
+    }
+
+    // Hide the grid when no projects match
+    projectGrid.style.display =
+      visibleCount === 0 ? "none" : "";
+  }
+
+  // Filter button interactions
+  allFilterControls.forEach(button => {
+    button.addEventListener("click", function () {
+      applyProjectFilter(this.dataset.projectFilter);
+    });
+  });
+
+  // Keyboard navigation between filter tabs
+  filterButtons.forEach((button, index) => {
+    button.addEventListener("keydown", function (event) {
+      let nextIndex = index;
+
+      if (event.key === "ArrowRight") {
+        nextIndex = (index + 1) % filterButtons.length;
+      } else if (event.key === "ArrowLeft") {
+        nextIndex =
+          (index - 1 + filterButtons.length) %
+          filterButtons.length;
+      } else if (event.key === "Home") {
+        nextIndex = 0;
+      } else if (event.key === "End") {
+        nextIndex = filterButtons.length - 1;
+      } else {
+        return;
+      }
+
+      event.preventDefault();
+
+      filterButtons[nextIndex].focus();
+
+      applyProjectFilter(
+        filterButtons[nextIndex].dataset.projectFilter
+      );
+    });
+  });
+
+  // Initial state
+  applyProjectFilter("all");
+
+  /*
+    If your existing project-rendering script adds cards
+    asynchronously, this observer reapplies the active filter.
+  */
+  const observer = new MutationObserver(function () {
+    applyProjectFilter(currentFilter);
+  });
+
+  observer.observe(projectGrid, {
+    childList: true
+  });
+});
+
+      </script>
+  </body>
+</html>

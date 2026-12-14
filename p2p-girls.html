@@ -1,0 +1,2677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#43233e">
+<title>P2P Girls | Girls Mentoring Girls, Girls Leading Change</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+:root {
+    --plum: #43233e;
+    --plum-dark: #30182d;
+    --coral: #e77c69;
+    --coral-light: #f5b5a6;
+    --cream: #faf6f0;
+    --white: #ffffff;
+    --ink: #28242a;
+    --muted: #777078;
+    --green: #6e8b70;
+    --line: #eae3e6;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', sans-serif;
+    --shadow: 0 15px 45px rgba(48,24,45,.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 105px 0;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--coral);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 24px;
+    height: 2px;
+    background: var(--coral);
+}
+
+.section-title {
+    font-family: var(--serif);
+    font-size: clamp(34px, 4.5vw, 53px);
+    line-height: 1.15;
+    font-weight: 600;
+    color: var(--plum);
+    letter-spacing: -1.3px;
+}
+
+.section-desc {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 620px;
+    margin-top: 18px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 15px 23px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s ease;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--coral);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--plum);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.65);
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--plum);
+}
+
+.btn-dark {
+    background: var(--plum);
+    color: white;
+}
+
+.btn-dark:hover {
+    background: var(--coral);
+    transform: translateY(-3px);
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar {
+    background: var(--plum-dark);
+    color: rgba(255,255,255,.8);
+    padding: 10px 0;
+    font-size: 11px;
+}
+
+.topbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.topbar-left, .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.topbar i {
+    color: var(--coral-light);
+    margin-right: 6px;
+}
+
+/* =========================
+   STICKY HEADER
+========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    transition: box-shadow .3s ease;
+}
+
+header.scrolled {
+    box-shadow: 0 7px 25px rgba(48,24,45,.09);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo-mark {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: var(--plum);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+}
+
+.logo-text strong {
+    display: block;
+    font-family: var(--serif);
+    color: var(--plum);
+    font-size: 22px;
+    line-height: 1;
+}
+
+.logo-text span {
+    display: block;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    color: var(--muted);
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 29px;
+    list-style: none;
+}
+
+.nav-links > li {
+    position: relative;
+}
+
+.nav-links > li > a {
+    font-size: 12px;
+    font-weight: 700;
+    color: #514850;
+    transition: .2s;
+}
+
+.nav-links > li > a:hover,
+.nav-links > li > a.active {
+    color: var(--coral);
+}
+
+.nav-cta {
+    padding: 12px 19px !important;
+    border-radius: 4px;
+    background: var(--plum);
+    color: white !important;
+}
+
+.nav-cta:hover {
+    background: var(--coral);
+}
+
+/* Dropdown */
+
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.dropdown-toggle i {
+    font-size: 10px;
+    transition: transform .3s;
+}
+
+.dropdown:hover .dropdown-toggle i,
+.dropdown.open .dropdown-toggle i {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 38px;
+    left: -18px;
+    width: 255px;
+    background: white;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    padding: 10px;
+    border-radius: 6px;
+    list-style: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: .25s;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown.open .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 13px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #514850;
+    border-radius: 4px;
+    transition: .2s;
+}
+
+.dropdown-menu a:hover {
+    background: var(--cream);
+    color: var(--coral);
+    padding-left: 18px;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    color: var(--plum);
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    background: var(--cream);
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border-radius: 50%;
+    border: 1px solid rgba(67,35,62,.09);
+    right: -170px;
+    top: -150px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: rgba(231,124,105,.07);
+    left: -130px;
+    bottom: -100px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 55px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    padding: 75px 0;
+}
+
+.hero-content {
+    animation: slideUp .8s ease both;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f4e8e7;
+    color: var(--plum);
+    padding: 10px 14px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.hero-tag span {
+    width: 7px;
+    height: 7px;
+    background: var(--coral);
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(43px, 5.7vw, 69px);
+    line-height: 1.08;
+    color: var(--plum);
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.hero h1 em {
+    color: var(--coral);
+    font-weight: 500;
+}
+
+.hero-content > p {
+    color: #777078;
+    line-height: 1.9;
+    font-size: 15px;
+    margin: 24px 0 30px;
+    max-width: 490px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-image {
+    height: 475px;
+    position: relative;
+}
+
+.hero-image img {
+    height: 100%;
+    border-radius: 180px 180px 8px 8px;
+    object-position: center;
+}
+
+.hero-image::before {
+    content: "";
+    position: absolute;
+    border: 1px solid var(--coral);
+    border-radius: 180px 180px 8px 8px;
+    inset: 13px -13px -13px 13px;
+    z-index: -1;
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 32px;
+    left: -42px;
+    background: white;
+    padding: 19px 22px;
+    box-shadow: var(--shadow);
+    border-radius: 5px;
+    max-width: 205px;
+}
+
+.hero-note strong {
+    display: block;
+    font-family: var(--serif);
+    color: var(--plum);
+    font-size: 25px;
+}
+
+.hero-note span {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+/* =========================
+   MARQUEE
+========================= */
+
+.marquee {
+    background: var(--plum);
+    color: white;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marquee 27s linear infinite;
+}
+
+.marquee-group {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 35px;
+    padding-right: 35px;
+}
+
+.marquee-item {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-family: var(--serif);
+    font-size: 23px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.marquee-item i {
+    color: var(--coral-light);
+    font-size: 12px;
+}
+
+@keyframes marquee {
+    to { transform: translateX(-50%); }
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-section {
+    background: white;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 85px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+    height: 470px;
+}
+
+.about-image img {
+    height: 100%;
+    border-radius: 5px;
+}
+
+.about-image-label {
+    position: absolute;
+    bottom: -20px;
+    right: -22px;
+    background: var(--coral);
+    color: white;
+    padding: 22px 27px;
+    max-width: 220px;
+    border-radius: 4px;
+}
+
+.about-image-label strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 28px;
+}
+
+.about-image-label span {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.about-content > p {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.about-highlight {
+    margin-top: 25px;
+    padding: 20px 22px;
+    background: var(--cream);
+    border-left: 3px solid var(--coral);
+    color: var(--plum);
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.about-list {
+    margin-top: 27px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.about-list div {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 12px;
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+.about-list i {
+    color: var(--coral);
+    margin-top: 3px;
+}
+
+/* =========================
+   WHO WE SERVE
+========================= */
+
+.serve-section {
+    background: var(--cream);
+    padding: 70px 0;
+}
+
+.serve-inner {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.serve-inner p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.serve-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.serve-points span {
+    background: white;
+    border: 1px solid #eee4e5;
+    border-radius: 30px;
+    padding: 12px 17px;
+    color: var(--plum);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================
+   HOW IT WORKS
+========================= */
+
+.how-section {
+    background: var(--plum);
+    color: white;
+}
+
+.how-section .section-title {
+    color: white;
+}
+
+.how-section .section-desc {
+    color: rgba(255,255,255,.65);
+}
+
+.how-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 65px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.step-card {
+    border-top: 1px solid rgba(255,255,255,.25);
+    padding-top: 25px;
+    transition: .3s;
+}
+
+.step-card:hover {
+    transform: translateY(-8px);
+}
+
+.step-number {
+    font-family: var(--serif);
+    font-size: 47px;
+    color: var(--coral-light);
+    margin-bottom: 20px;
+}
+
+.step-card h3 {
+    font-family: var(--serif);
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.step-card p {
+    color: rgba(255,255,255,.67);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.session-box {
+    background: white;
+    color: var(--ink);
+    border-radius: 5px;
+    padding: 35px 40px;
+    margin-top: 75px;
+}
+
+.session-box h3 {
+    font-family: var(--serif);
+    color: var(--plum);
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.session-flow {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.session-item {
+    padding: 18px 14px;
+    background: var(--cream);
+    border-radius: 4px;
+}
+
+.session-item span {
+    display: block;
+    color: var(--coral);
+    font-size: 10px;
+    font-weight: 800;
+    margin-bottom: 9px;
+    text-transform: uppercase;
+}
+
+.session-item strong {
+    display: block;
+    font-size: 13px;
+    color: var(--plum);
+    margin-bottom: 6px;
+}
+
+.session-item p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* =========================
+   PEER LEADERS
+========================= */
+
+.leaders-section {
+    background: var(--cream);
+}
+
+.leaders-intro {
+    max-width: 700px;
+    margin-bottom: 50px;
+}
+
+.leaders-intro p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 17px;
+}
+
+.qualities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 70px;
+}
+
+.quality {
+    background: white;
+    padding: 22px;
+    border-radius: 4px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    transition: .3s;
+}
+
+.quality:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-4px);
+}
+
+.quality-icon {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f8e8e5;
+    color: var(--coral);
+}
+
+.quality p {
+    font-size: 12px;
+    line-height: 1.7;
+    font-weight: 600;
+    color: var(--plum);
+    padding-top: 5px;
+}
+
+.modules-heading {
+    margin-bottom: 30px;
+}
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.module-card {
+    display: grid;
+    grid-template-columns: 65px 1fr;
+    gap: 18px;
+    background: white;
+    padding: 28px;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.module-card:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+.module-number {
+    font-family: var(--serif);
+    font-size: 38px;
+    color: var(--coral);
+}
+
+.module-card h3 {
+    font-family: var(--serif);
+    font-size: 21px;
+    color: var(--plum);
+    margin-bottom: 11px;
+}
+
+.module-card p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: var(--muted);
+}
+
+/* =========================
+   LEADERSHIP
+========================= */
+
+.management-section {
+    background: white;
+}
+
+.management-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.management-header .section-desc {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.management-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 790px;
+    margin: auto;
+    gap: 25px;
+}
+
+.leader-card {
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.leader-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.leader-card img {
+    height: 330px;
+    object-position: center top;
+}
+
+.leader-info {
+    padding: 23px;
+    text-align: center;
+}
+
+.leader-info h3 {
+    font-family: var(--serif);
+    color: var(--plum);
+    font-size: 22px;
+}
+
+.leader-info p {
+    font-size: 11px;
+    color: var(--coral);
+    font-weight: 700;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* =========================
+   SAFEGUARDING
+========================= */
+
+.safeguarding {
+    background: #f8eeeb;
+    padding: 65px 0;
+}
+
+.safe-inner {
+    display: grid;
+    grid-template-columns: 75px 1fr;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.safe-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: white;
+    color: var(--coral);
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+}
+
+.safe-inner h3 {
+    font-family: var(--serif);
+    color: var(--plum);
+    font-size: 27px;
+    margin-bottom: 13px;
+}
+
+.safe-inner p {
+    font-size: 13px;
+    color: #71666d;
+    line-height: 1.9;
+    max-width: 850px;
+}
+
+/* =========================
+   IMPACT
+========================= */
+
+.impact-section {
+    background: white;
+}
+
+.impact-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.impact-header .section-desc {
+    max-width: 430px;
+}
+
+.impact-banner {
+    background: var(--plum);
+    border-radius: 6px;
+    padding: 55px;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 50px;
+    align-items: center;
+    color: white;
+}
+
+.impact-number {
+    font-family: var(--serif);
+    font-size: clamp(80px, 10vw, 125px);
+    line-height: 1;
+    color: var(--coral-light);
+}
+
+.impact-number span {
+    font-size: 35px;
+}
+
+.impact-banner h3 {
+    font-family: var(--serif);
+    font-size: 30px;
+    margin-bottom: 14px;
+}
+
+.impact-banner p {
+    color: rgba(255,255,255,.67);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.impact-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.impact-result {
+    padding: 24px 19px;
+    background: var(--cream);
+    border-radius: 4px;
+}
+
+.impact-result i {
+    color: var(--coral);
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.impact-result p {
+    color: var(--plum);
+    font-size: 12px;
+    line-height: 1.7;
+    font-weight: 600;
+}
+
+.impact-note {
+    margin-top: 30px;
+    padding: 20px;
+    border-left: 3px solid var(--green);
+    background: #f1f5ef;
+    color: #526e55;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery-section {
+    background: var(--cream);
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr .8fr;
+    grid-template-rows: 230px 230px;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #e8dce1;
+    cursor: pointer;
+}
+
+.gallery-item:first-child {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    height: 100%;
+    transition: transform .6s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgba(30,15,27,.65));
+    pointer-events: none;
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 19px;
+    left: 19px;
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.gallery-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 24px;
+}
+
+/* =========================
+   BRING TO YOUR SCHOOL
+========================= */
+
+.school-section {
+    background: white;
+}
+
+.school-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.school-content > p {
+    font-size: 14px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+.school-requirements {
+    margin-top: 30px;
+    display: grid;
+    gap: 16px;
+}
+
+.requirement {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    font-size: 12px;
+    color: #554b53;
+    line-height: 1.7;
+}
+
+.requirement i {
+    color: var(--green);
+    margin-top: 3px;
+}
+
+.contact-details {
+    margin-top: 35px;
+    display: grid;
+    gap: 17px;
+}
+
+.contact-detail {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    font-size: 12px;
+    color: #645b63;
+}
+
+.contact-detail i {
+    width: 36px;
+    height: 36px;
+    background: var(--cream);
+    color: var(--coral);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.school-form {
+    padding: 35px;
+    background: var(--cream);
+    border-radius: 5px;
+}
+
+.school-form h3 {
+    font-family: var(--serif);
+    font-size: 27px;
+    color: var(--plum);
+    margin-bottom: 8px;
+}
+
+.school-form > p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 27px;
+    line-height: 1.7;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    color: #4d424a;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #e6dce0;
+    background: white;
+    padding: 14px;
+    border-radius: 4px;
+    outline: none;
+    font-size: 12px;
+    color: var(--ink);
+    transition: .2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--coral);
+    box-shadow: 0 0 0 3px rgba(231,124,105,.09);
+}
+
+.form-group textarea {
+    height: 115px;
+    resize: vertical;
+}
+
+.school-form button {
+    width: 100%;
+    border: 0;
+}
+
+.form-note {
+    text-align: center;
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 13px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: var(--plum-dark);
+    color: white;
+    padding: 70px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr .8fr 1fr;
+    gap: 65px;
+    padding-bottom: 55px;
+}
+
+.footer-brand .logo-mark {
+    background: var(--coral);
+}
+
+.footer-brand .logo-text strong {
+    color: white;
+}
+
+.footer-brand .logo-text span {
+    color: rgba(255,255,255,.55);
+}
+
+.footer-brand > p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: rgba(255,255,255,.6);
+    margin-top: 22px;
+    max-width: 340px;
+}
+
+.footer-column h4 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 23px;
+    text-transform: uppercase;
+}
+
+.footer-column ul {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+}
+
+.footer-column a,
+.footer-column li {
+    color: rgba(255,255,255,.6);
+    font-size: 12px;
+    line-height: 1.7;
+    transition: .2s;
+}
+
+.footer-column a:hover {
+    color: var(--coral-light);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.13);
+    padding-top: 23px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: rgba(255,255,255,.5);
+    font-size: 10px;
+}
+
+/* =========================
+   SCROLL ANIMATIONS
+========================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-links > li > a {
+        font-size: 11px;
+    }
+
+    .hero-grid {
+        gap: 35px;
+    }
+
+    .about-grid, .school-grid {
+        gap: 45px;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .impact-banner {
+        padding: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 75px 0;
+    }
+
+    .topbar-inner {
+        justify-content: center;
+    }
+
+    .topbar-left {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 15px;
+    }
+
+    .topbar-right {
+        display: none;
+    }
+
+    .navbar {
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 15px 5% 25px;
+        background: white;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 15px 25px rgba(48,24,45,.07);
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links > li {
+        border-bottom: 1px solid #f2edf0;
+    }
+
+    .nav-links > li > a {
+        display: flex;
+        padding: 15px 0;
+        font-size: 13px;
+    }
+
+    .dropdown-toggle {
+        justify-content: space-between;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        display: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: 0;
+        padding: 0 0 10px 12px;
+    }
+
+    .dropdown.open .dropdown-menu {
+        display: block;
+    }
+
+    .dropdown:hover .dropdown-menu {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-cta {
+        justify-content: center !important;
+        margin-top: 12px;
+        padding: 13px !important;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        padding: 65px 0 75px;
+        gap: 50px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 10vw, 60px);
+    }
+
+    .hero-image {
+        width: 85%;
+        height: 410px;
+        margin: auto;
+    }
+
+    .hero-note {
+        left: -20px;
+    }
+
+    .about-grid, .serve-inner, .school-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .about-image {
+        width: 90%;
+        height: 400px;
+    }
+
+    .about-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .how-heading, .impact-header, .gallery-header {
+        display: block;
+    }
+
+    .how-heading .section-desc,
+    .impact-header .section-desc {
+        margin-bottom: 10px;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .session-flow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .session-item:last-child {
+        grid-column: span 2;
+    }
+
+    .qualities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .modules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .management-grid {
+        max-width: 600px;
+    }
+
+    .leader-card img {
+        height: 280px;
+    }
+
+    .impact-banner {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .impact-results {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 250px 200px 200px;
+    }
+
+    .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+    }
+
+    .section-title {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        height: 330px;
+        width: 88%;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .about-image {
+        height: 330px;
+    }
+
+    .about-image-label {
+        right: -10px;
+        padding: 16px;
+    }
+
+    .about-list {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .session-box {
+        padding: 24px 18px;
+    }
+
+    .session-flow {
+        grid-template-columns: 1fr;
+    }
+
+    .session-item:last-child {
+        grid-column: auto;
+    }
+
+    .qualities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .module-card {
+        grid-template-columns: 45px 1fr;
+        padding: 21px 16px;
+    }
+
+    .management-grid {
+        grid-template-columns: 1fr;
+        max-width: 330px;
+    }
+
+    .leader-card img {
+        height: 350px;
+    }
+
+    .safe-inner {
+        grid-template-columns: 1fr;
+    }
+
+    .impact-banner {
+        padding: 30px 23px;
+    }
+
+    .impact-results {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 230px);
+    }
+
+    .gallery-item:first-child {
+        grid-column: auto;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .school-form {
+        padding: 25px 18px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container topbar-inner">
+        <div class="topbar-left">
+            <span><i class="fas fa-location-dot"></i> Zaria, Kaduna State</span>
+            <span><i class="fas fa-envelope"></i> p2p-girls-unit@ucsi.org.ng</span>
+        </div>
+        <div class="topbar-right">
+            <span><i class="fas fa-heart"></i> Girls Mentoring Girls, Girls Leading Change.</span>
+        </div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            <div class="logo-mark">
+                <i class="fas fa-people-group"></i>
+            </div>
+            <div class="logo-text">
+                <strong>P2P Girls</strong>
+                <span>A UCSI Initiative</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li class="dropdown" id="p2pDropdown">
+                <a href="#about" class="dropdown-toggle" id="dropdownToggle" aria-haspopup="true" aria-expanded="false">
+                    P2P Girls <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <ul class="dropdown-menu">
+                    <li><a href="#about">About P2P Girls</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#peer-leaders">Peer Leaders</a></li>
+                    <li><a href="#impact">Our Impact</a></li>
+                    <li><a href="#gallery">Photo Gallery</a></li>
+                    <li><a href="#school">Bring P2P Girls to Your School</a></li>
+                </ul>
+            </li>
+
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#peer-leaders">Peer Leaders</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#school" class="nav-cta">Partner With Us <i class="fas fa-arrow-right"></i></a></li>
+
+        </ul>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+            
+
+            <h1>
+                Girls mentoring girls.<br>
+                <em>Girls leading change.</em>
+            </h1>
+
+            <p>
+                Every girl deserves the opportunity to learn, grow and lead.
+                Through peer mentorship, digital skills and life education,
+                we are creating spaces where girls support girls and build
+                stronger communities together.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">
+                    Discover P2P Girls <i class="fas fa-arrow-right"></i>
+                </a>
+
+                <a href="#school" class="btn btn-dark">
+                    Bring Us To Your School
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <!-- Replace with an actual UCSI programme photograph -->
+            <img src="girls-hero.png" alt="Girls participating in a P2P Girls mentoring activity">
+
+            <div class="hero-note">
+                <strong>150 Girls</strong>
+                <span>Reached through our pilot programme in Zaria.</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+    <div class="marquee-track">
+
+        <div class="marquee-group">
+            <div class="marquee-item">TRAIN <i class="fas fa-star"></i></div>
+            <div class="marquee-item">TALK <i class="fas fa-star"></i></div>
+            <div class="marquee-item">SHARE <i class="fas fa-star"></i></div>
+            <div class="marquee-item">ACT <i class="fas fa-star"></i></div>
+        </div>
+
+        <div class="marquee-group" aria-hidden="true">
+            <div class="marquee-item">TRAIN <i class="fas fa-star"></i></div>
+            <div class="marquee-item">TALK <i class="fas fa-star"></i></div>
+            <div class="marquee-item">SHARE <i class="fas fa-star"></i></div>
+            <div class="marquee-item">ACT <i class="fas fa-star"></i></div>
+        </div>
+
+        <div class="marquee-group" aria-hidden="true">
+            <div class="marquee-item">TRAIN <i class="fas fa-star"></i></div>
+            <div class="marquee-item">TALK <i class="fas fa-star"></i></div>
+            <div class="marquee-item">SHARE <i class="fas fa-star"></i></div>
+            <div class="marquee-item">ACT <i class="fas fa-star"></i></div>
+        </div>
+
+        <div class="marquee-group" aria-hidden="true">
+            <div class="marquee-item">TRAIN <i class="fas fa-star"></i></div>
+            <div class="marquee-item">TALK <i class="fas fa-star"></i></div>
+            <div class="marquee-item">SHARE <i class="fas fa-star"></i></div>
+            <div class="marquee-item">ACT <i class="fas fa-star"></i></div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image reveal">
+            <!-- Replace with a real P2P Girls programme image -->
+            <img src="girls-about.jpg" alt="P2P Girls programme activities">
+
+            <div class="about-image-label">
+                <strong>One Girl.</strong>
+                <span>One opportunity to make a difference in another girl's life.</span>
+            </div>
+        </div>
+
+        <div class="about-content reveal">
+            <span class="eyebrow">About P2P Girls</span>
+
+            <h2 class="section-title">
+                A girl who learns can help another girl grow.
+            </h2>
+
+            <p>
+                P2P Girls is the flagship programme of the United Community
+                Support Initiative (UCSI), Zaria, Kaduna State.
+            </p>
+
+            <p>
+                Many girls in our communities are out of school, lack mentorship,
+                digital skills, confidence and access to health information.
+                Government services alone are not reaching them.
+            </p>
+
+            <p>
+                UCSI created the P2P Girls Unit so that girls can help girls.
+                A trained girl mentors another girl. A confident girl raises
+                another confident girl.
+            </p>
+
+            <div class="about-highlight">
+                "We believe that when girls are equipped with knowledge,
+                confidence and support, they become agents of change."
+            </div>
+
+            <h3 style="font-family:var(--serif);color:var(--plum);margin-top:30px;font-size:21px;">
+                What P2P Girls Does
+            </h3>
+
+            <div class="about-list">
+                <div><i class="fas fa-check-circle"></i> Peer Mentorship and Life Skills</div>
+                <div><i class="fas fa-check-circle"></i> Digital Literacy Training</div>
+                <div><i class="fas fa-check-circle"></i> Personal and Menstrual Hygiene</div>
+                <div><i class="fas fa-check-circle"></i> Environmental Protection</div>
+                <div><i class="fas fa-check-circle"></i> Leadership and Confidence</div>
+                <div><i class="fas fa-check-circle"></i> School and Community Outreach</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section class="serve-section">
+    <div class="container serve-inner reveal">
+
+        <div>
+            <span class="eyebrow">Who We Serve</span>
+            <h2 class="section-title" style="font-size:35px;">
+                Every girl deserves a chance.
+            </h2>
+        </div>
+
+        <div>
+            <p>
+                We work with girls and young women in schools and communities,
+                especially those from low-income families, out-of-school girls
+                and girls with limited access to mentorship and skills.
+            </p>
+
+            <div class="serve-points" style="margin-top:22px;">
+                <span>School Girls</span>
+                <span>Out-of-School Girls</span>
+                <span>Young Women</span>
+                <span>Underserved Communities</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section how-section" id="how-it-works">
+    <div class="container">
+
+        <div class="how-heading reveal">
+            <div>
+                <span class="eyebrow">Our Approach</span>
+                <h2 class="section-title">A girl helping another girl.</h2>
+            </div>
+
+            <p class="section-desc">
+                Peer mentorship means a girl helping another girl. A trained
+                girl becomes a Peer Educator and teaches, guides and encourages
+                other girls in her school and community.
+            </p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step-card reveal">
+                <div class="step-number">01</div>
+                <h3>UCSI Trains</h3>
+                <p>
+                    UCSI trains selected girls in digital literacy, hygiene,
+                    environmental protection, leadership and life skills.
+                </p>
+            </div>
+
+            <div class="step-card reveal">
+                <div class="step-number">02</div>
+                <h3>Girl Becomes Peer Educator</h3>
+                <p>
+                    The trained girl becomes a Peer Educator, trusted to share
+                    what she has learned with other girls.
+                </p>
+            </div>
+
+            <div class="step-card reveal">
+                <div class="step-number">03</div>
+                <h3>Peer Sessions in School</h3>
+                <p>
+                    Peer Educators lead short sessions in their schools with
+                    guidance and support from UCSI officers.
+                </p>
+            </div>
+
+            <div class="step-card reveal">
+                <div class="step-number">04</div>
+                <h3>Girls Lead Change</h3>
+                <p>
+                    Trained girls mentor new girls, creating a continuous
+                    cycle of learning, confidence and leadership.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="session-box reveal">
+            <h3>How a Peer Session Works in School</h3>
+
+            <div class="session-flow">
+
+                <div class="session-item">
+                    <span>01 · Opening</span>
+                    <strong>Start Together</strong>
+                    <p>Greeting and attendance.</p>
+                </div>
+
+                <div class="session-item">
+                    <span>02 · Recap</span>
+                    <strong>Look Back</strong>
+                    <p>What did we learn last time?</p>
+                </div>
+
+                <div class="session-item">
+                    <span>03 · Lesson</span>
+                    <strong>Learn Something New</strong>
+                    <p>One simple topic with 4–5 key messages.</p>
+                </div>
+
+                <div class="session-item">
+                    <span>04 · Discussion</span>
+                    <strong>Share Ideas</strong>
+                    <p>Girls ask questions and share experiences.</p>
+                </div>
+
+                <div class="session-item">
+                    <span>05 · Closing</span>
+                    <strong>Pass It On</strong>
+                    <p>What will you teach another girl this week?</p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PEER LEADERS -->
+<section class="section leaders-section" id="peer-leaders">
+    <div class="container">
+
+        <div class="leaders-intro reveal">
+            <span class="eyebrow">Peer Leadership</span>
+            <h2 class="section-title">Our peer leaders are the programme.</h2>
+            <p>
+                A Peer Educator is a girl who has been trained by UCSI in
+                digital literacy, hygiene, environment, leadership and life
+                skills, and is trusted to teach other girls.
+            </p>
+        </div>
+
+        <h3 style="font-family:var(--serif);font-size:25px;color:var(--plum);margin-bottom:22px;">
+            Qualities of a Good Peer Educator
+        </h3>
+
+        <div class="qualities-grid">
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-heart"></i></div>
+                <p>Respectful and disciplined.</p>
+            </div>
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-clock"></i></div>
+                <p>Punctual and committed.</p>
+            </div>
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-ear-listen"></i></div>
+                <p>A good listener, not a gossiper.</p>
+            </div>
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-microphone"></i></div>
+                <p>Confident speaking in front of others.</p>
+            </div>
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-book-open"></i></div>
+                <p>Shares information accurately.</p>
+            </div>
+
+            <div class="quality reveal">
+                <div class="quality-icon"><i class="fas fa-handshake-angle"></i></div>
+                <p>Never uses her position to bully others.</p>
+            </div>
+
+        </div>
+
+        <div class="modules-heading reveal">
+            <span class="eyebrow">Learning and Development</span>
+            <h2 class="section-title" style="font-size:36px;">Four training modules.</h2>
+        </div>
+
+        <div class="modules-grid">
+
+            <div class="module-card reveal">
+                <div class="module-number">01</div>
+                <div>
+                    <h3>Digital Literacy</h3>
+                    <p>
+                        Learning how to use phones and computers safely,
+                        understanding responsible internet use and knowing
+                        how to protect personal information online.
+                    </p>
+                </div>
+            </div>
+
+            <div class="module-card reveal">
+                <div class="module-number">02</div>
+                <div>
+                    <h3>Personal and Menstrual Hygiene</h3>
+                    <p>
+                        Handwashing, body care, proper use and disposal of
+                        sanitary pads, and creating an environment where
+                        menstruation is understood without shame.
+                    </p>
+                </div>
+            </div>
+
+            <div class="module-card reveal">
+                <div class="module-number">03</div>
+                <div>
+                    <h3>Environmental Protection</h3>
+                    <p>
+                        Keeping schools and surroundings clean, avoiding
+                        littering, planting trees, and learning the importance
+                        of recycling and reusing materials.
+                    </p>
+                </div>
+            </div>
+
+            <div class="module-card reveal">
+                <div class="module-number">04</div>
+                <div>
+                    <h3>Leadership, Self-Esteem and Life Skills</h3>
+                    <p>
+                        Knowing your worth, speaking with confidence, serving
+                        others, setting personal goals and learning to say no
+                        to peer pressure and abuse.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- UNIT MANAGEMENT -->
+<section class="section management-section">
+    <div class="container">
+
+        <div class="management-header reveal">
+            <span class="eyebrow">Our Leadership</span>
+            <h2 class="section-title">Meet the women leading P2P Girls.</h2>
+            <p class="section-desc">
+                The P2P Girls Unit is guided by dedicated leadership committed
+                to creating opportunities and supporting girls to become
+                confident peer educators and community leaders.
+            </p>
+        </div>
+
+        <div class="management-grid">
+
+            <div class="leader-card reveal">
+                <!-- Replace with Aisha's actual photograph -->
+                <img src="girls2.jpeg" alt="Mrs. Aisha Aliyu Gambo">
+                <div class="leader-info">
+                    <h3>Mrs. Aisha Aliyu Gambo</h3>
+                    <p>Manager, Peer-to-Peer Girls Unit</p>
+                </div>
+            </div>
+
+            <div class="leader-card reveal">
+                <!-- Replace with Blessing's actual photograph -->
+                <img src="girls1.jpeg" alt="Mrs. Blessing Luka">
+                <div class="leader-info">
+                    <h3>Mrs. Blessing Luka</h3>
+                    <p>Deputy Manager, Peer-to-Peer Girls Unit</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SAFEGUARDING -->
+<section class="safeguarding">
+    <div class="container safe-inner reveal">
+
+        <div class="safe-icon">
+            <i class="fas fa-shield-heart"></i>
+        </div>
+
+        <div>
+            <span class="eyebrow">Our Promise</span>
+            <h3>Every girl deserves to be safe.</h3>
+
+            <p>
+                UCSI has zero tolerance for abuse, exploitation or harm of
+                any girl. Protection is more important than any activity,
+                photograph or report. Every girl has the right to be safe,
+                respected and heard. We obtain written parental consent
+                before taking or using any photograph or video of a girl.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section impact-section" id="impact">
+    <div class="container">
+
+        <div class="impact-header reveal">
+            <div>
+                <span class="eyebrow">Our Impact</span>
+                <h2 class="section-title">150 girls trained.<br>And this is just the beginning.</h2>
+            </div>
+
+            <p class="section-desc">
+                Our pilot programme in Zaria has reached 150 girls as
+                direct beneficiaries. Each girl represents an opportunity
+                to create positive change in her school and community.
+            </p>
+        </div>
+
+        <div class="impact-banner reveal">
+
+            <div>
+                <div class="impact-number">150<span>+</span></div>
+                <p style="color:var(--coral-light);font-weight:700;margin-top:12px;">
+                    GIRLS TRAINED
+                </p>
+            </div>
+
+            <div>
+                <h3>Small steps. Meaningful change.</h3>
+                <p>
+                    Through practical learning and peer-led activities,
+                    girls are gaining knowledge, building confidence and
+                    developing the skills to positively influence others.
+                    Our work in Zaria is only the beginning.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="impact-results">
+
+            <div class="impact-result reveal">
+                <i class="fas fa-laptop"></i>
+                <p>Girls can now use phones and computers more safely and confidently.</p>
+            </div>
+
+            <div class="impact-result reveal">
+                <i class="fas fa-hands-bubbles"></i>
+                <p>Girls understand menstrual hygiene and are no longer ashamed.</p>
+            </div>
+
+            <div class="impact-result reveal">
+                <i class="fas fa-leaf"></i>
+                <p>Girls are learning to keep their schools and surroundings clean.</p>
+            </div>
+
+            <div class="impact-result reveal">
+                <i class="fas fa-users"></i>
+                <p>Girls are speaking with confidence and leading peer sessions.</p>
+            </div>
+
+        </div>
+
+        <div class="impact-note reveal">
+            <i class="fas fa-circle-info"></i>
+            P2P Girls is a standalone Unit under the Office of the Executive
+            Director/CEO of UCSI. It works WITH Programmes, not UNDER Programmes.
+        </div>
+
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+    <div class="container">
+
+        <div class="gallery-header reveal">
+            <div>
+                <span class="eyebrow">Moments That Matter</span>
+                <h2 class="section-title">See P2P Girls in action.</h2>
+                <p class="section-desc">
+                    A glimpse into our training sessions, peer learning
+                    activities and community outreach.
+                </p>
+            </div>
+
+            <a href="#school" class="btn btn-dark">
+                Be Part of Our Story <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item reveal">
+                <img src="gg4.png" alt="P2P Girls training session">
+                <div class="gallery-caption">Learning Together</div>
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="gg14.jpg" alt="Girls participating in peer education">
+                <div class="gallery-caption">Peer Learning</div>
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="ggg3.png" alt="P2P Girls school activity">
+                <div class="gallery-caption">School Outreach</div>
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="ga7.jpg" alt="Girls learning digital skills">
+                <div class="gallery-caption">Digital Skills</div>
+            </div>
+
+            <div class="gallery-item reveal">
+                <img src="gg3.jpg" alt="P2P Girls community engagement">
+                <div class="gallery-caption">Community Engagement</div>
+            </div>
+
+        </div>
+
+        <p class="gallery-note">
+            Photos from our P2P Girls pilot in Zaria, Kaduna State.
+        </p>
+
+    </div>
+</section>
+
+<!-- BRING P2P GIRLS TO YOUR SCHOOL -->
+<section class="section school-section" id="school">
+    <div class="container school-grid">
+
+        <div class="school-content reveal">
+
+            <span class="eyebrow">Get Involved</span>
+
+            <h2 class="section-title">
+                Bring P2P Girls to your school.
+            </h2>
+
+            <p>
+                Is your school in Zaria or Kaduna State? Do you want your
+                girls to be confident, digitally skilled, healthy and
+                prepared to become strong leaders?
+            </p>
+
+            <p>
+                Invite UCSI to your school and give your girls the opportunity
+                to learn, support one another and become peer educators.
+            </p>
+
+            <h3 style="font-family:var(--serif);color:var(--plum);font-size:22px;margin-top:32px;">
+                What We Need From Your School
+            </h3>
+
+            <div class="school-requirements">
+
+                <div class="requirement">
+                    <i class="fas fa-circle-check"></i>
+                    <span>Permission from the Principal or School Management.</span>
+                </div>
+
+                <div class="requirement">
+                    <i class="fas fa-circle-check"></i>
+                    <span>A safe space for programme sessions.</span>
+                </div>
+
+                <div class="requirement">
+                    <i class="fas fa-circle-check"></i>
+                    <span>A teacher to serve as the school focal person.</span>
+                </div>
+
+                <div class="requirement">
+                    <i class="fas fa-circle-check"></i>
+                    <span>Parental consent for participating girls.</span>
+                </div>
+
+            </div>
+
+            <div class="contact-details">
+
+                <div class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <span>p2p-girls-unit@ucsi.org.ng</span>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="fas fa-phone"></i>
+                    <span>+234 704 022 1995 / +234 816 444 4297</span>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="fas fa-location-dot"></i>
+                    <span>B29, Circular Road, G.R.A, Zaria, Kaduna State.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SCHOOL FORM -->
+        <div class="school-form reveal">
+
+            <h3>Let's bring P2P Girls to your school.</h3>
+            <p>
+                Complete the details below and our team will be able
+                to learn more about your school.
+            </p>
+
+            <form id="schoolForm">
+
+                <div class="form-group">
+                    <label for="schoolName">School Name *</label>
+                    <input type="text" id="schoolName" placeholder="Enter your school name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactPerson">Contact Person *</label>
+                        <input type="text" id="contactPerson" placeholder="Full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="080XXXXXXXX" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="girlsCount">Number of Girls *</label>
+                    <input type="number" id="girlsCount" min="1" placeholder="e.g. 50" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Message</label>
+                    <textarea id="message" placeholder="Tell us a little about your school and what you need..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="fab fa-whatsapp"></i> Send School Invitation
+                </button>
+
+                <div class="form-note">
+                    Your information will be prepared as a WhatsApp message to UCSI.
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    <div class="logo-mark">
+                        <i class="fas fa-people-group"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        <strong>P2P Girls</strong>
+                        <span>A UCSI Initiative</span>
+                    </div>
+                </a>
+
+                <p>
+                    Girls mentoring girls, girls leading change.
+                    Through peer mentorship, education and community
+                    engagement, we are helping girls discover their
+                    potential and become leaders.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+
+                <ul>
+                    <li><a href="#about">About P2P Girls</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#peer-leaders">Peer Leaders</a></li>
+                    <li><a href="#impact">Our Impact</a></li>
+                    <li><a href="#gallery">Photo Gallery</a></li>
+                    <li><a href="#school">Join Our Initiative</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Contact UCSI</h4>
+
+                <ul>
+                    <li><i class="fas fa-envelope" style="color:var(--coral-light);margin-right:8px;"></i> p2p-girls-unit@ucsi.org.ng</li>
+                    <li><i class="fas fa-phone" style="color:var(--coral-light);margin-right:8px;"></i> +234 704 022 1995</li>
+                    <li><i class="fas fa-phone" style="color:var(--coral-light);margin-right:8px;"></i> +234 816 444 4297</li>
+                    <li><i class="fas fa-location-dot" style="color:var(--coral-light);margin-right:8px;"></i> B29, Circular Road, G.R.A, Zaria, Kaduna State.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> P2P Girls | United Community Support Initiative.</span>
+            <span>Girls Mentoring Girls, Girls Leading Change.</span>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+/* =========================
+   STICKY HEADER SHADOW
+========================= */
+
+const header = document.getElementById('header');
+
+window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+});
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const dropdown = document.getElementById('p2pDropdown');
+const dropdownToggle = document.getElementById('dropdownToggle');
+
+menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('active');
+
+    menuToggle.innerHTML = isOpen
+        ? '<i class="fas fa-xmark"></i>'
+        : '<i class="fas fa-bars"></i>';
+
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+dropdownToggle.addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+        e.preventDefault();
+
+        const isOpen = dropdown.classList.toggle('open');
+        dropdownToggle.setAttribute('aria-expanded', String(isOpen));
+    }
+});
+
+/* Close navigation when a link is clicked */
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        if (link === dropdownToggle && window.innerWidth <= 768) return;
+
+        navLinks.classList.remove('active');
+        dropdown.classList.remove('open');
+
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        menuToggle.setAttribute('aria-expanded', 'false');
+        dropdownToggle.setAttribute('aria-expanded', 'false');
+    });
+});
+
+/* Close menus when clicking outside */
+
+document.addEventListener('click', (e) => {
+    if (!dropdown.contains(e.target) && window.innerWidth <= 768) {
+        dropdown.classList.remove('open');
+        dropdownToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    if (!navLinks.contains(e.target) && !menuToggle.contains(e.target)) {
+        navLinks.classList.remove('active');
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        menuToggle.setAttribute('aria-expanded', 'false');
+    }
+});
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+
+/* =========================
+   SCHOOL FORM TO WHATSAPP
+========================= */
+
+document.getElementById('schoolForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const school = document.getElementById('schoolName').value.trim();
+    const contact = document.getElementById('contactPerson').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const girls = document.getElementById('girlsCount').value;
+    const message = document.getElementById('message').value.trim();
+
+    if (!school || !contact || !phone || !girls) {
+        alert('Please complete all required fields.');
+        return;
+    }
+
+    const whatsappMessage =
+`Hello P2P Girls / UCSI Team,
+
+I would like to invite P2P Girls to our school.
+
+SCHOOL INFORMATION
+
+School Name: ${school}
+Contact Person: ${contact}
+Phone Number: ${phone}
+Number of Girls: ${girls}
+
+Additional Message:
+${message || 'No additional message.'}
+
+We look forward to hearing from your team.
+
+Thank you.`;
+
+    // UCSI's first contact number, without the + sign.
+    const whatsappNumber = '2347040221995';
+
+    const whatsappURL =
+        'https://wa.me/' + whatsappNumber +
+        '?text=' + encodeURIComponent(whatsappMessage);
+
+    window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+});
+
+/* =========================
+   CURRENT YEAR
+========================= */
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
